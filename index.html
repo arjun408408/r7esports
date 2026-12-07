@@ -35,7 +35,7 @@
   "author": { "@type": "Organization", "name": "Team Ruthless" },
   "creator": { "@type": "Person", "name": "Nalox" },
   "softwareVersion": "3.0.0",
-  "downloadUrl": "https://github.com/arjun408408/r7esports/releases/latest/download/R7-ESPORTS-v3.apk"
+  "downloadUrl": "https://arjun408408.github.io/r7esports/app.apk"
 }
 </script>
 <script type="application/ld+json">
@@ -46,54 +46,93 @@
     { "@type": "Question", "name": "What is R7 E-SPORTS?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS is a free Android app built for Free Fire esports teams. It helps a team fix player roles, plan matches in a visual playbook, study map info, complete daily practice drills with an alarm reminder, and track the team's goal. It was made by Nalox for Team Ruthless." } },
     { "@type": "Question", "name": "Which is the best app for Free Fire esports team management?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS is designed specifically for Free Fire esports team management: Google sign-in, team creation with a leader, fixed roles (Rusher, 2nd Rusher, Sniper, 3rd Rusher), a drawable playbook for match plans, per-map info layers, drill targets with screenshot auto-check, and a repeating alarm until drills are done." } },
     { "@type": "Question", "name": "Which maps does R7 E-SPORTS cover?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS covers five Free Fire maps — Bermuda, Purgatory, Kalahari, NeXTerra and Solara — with marked coins, vehicles, gun racks, arsenals, vending machines, loot crates and revive points, plus a zone guide and late-rotation plans for Bermuda (Sentosa and Shipyard drops)." } },
-    { "@type": "Question", "name": "How can I download R7 E-SPORTS?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS is free. You can download the Android APK from the official R7 E-SPORTS page on GitHub and install it on any Android phone. Sign in with Google, create your team or join with a team code, and share the app with your teammates." } },
+    { "@type": "Question", "name": "How can I download R7 E-SPORTS?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS is free. You can download the Android APK from the official R7 E-SPORTS page and install it on any Android phone. Sign in with Google, create your team or join with a team code, and share the app with your teammates." } },
     { "@type": "Question", "name": "Who made R7 E-SPORTS?", "acceptedAnswer": { "@type": "Answer", "text": "R7 E-SPORTS was made by Nalox for Team Ruthless, a Free Fire esports team from West Bengal, India, whose goal is to qualify for T1 and FFMIC and represent West Bengal." } }
   ]
 }
 </script>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
-  body { background:#0A0E13; color:#E8EEF4; font-family:'Segoe UI', Arial, sans-serif; line-height:1.6; }
-  .wrap { max-width:880px; margin:0 auto; padding:24px 18px 60px; }
-  header { text-align:center; padding:38px 0 8px; }
-  header img { width:150px; height:150px; border-radius:28px; }
-  h1 { font-size:44px; letter-spacing:1px; margin-top:14px; }
-  h1 span { color:#FF4B3E; }
-  .tag { color:#7FB2E8; font-size:19px; margin-top:6px; }
-  .goal { display:inline-block; margin-top:16px; background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; padding:8px 18px; border-radius:999px; font-size:15px; }
-  .dl { display:inline-block; margin-top:26px; background:#FF4B3E; color:#fff; text-decoration:none; font-weight:700; font-size:19px; padding:14px 38px; border-radius:12px; }
-  .dl:hover { background:#E23A2E; }
-  .free { color:#8AA0B5; font-size:14px; margin-top:8px; }
-  h2 { font-size:27px; margin:42px 0 14px; color:#fff; }
+  html { scroll-behavior:smooth; }
+  body { background:#07090D; color:#E8EEF4; font-family:'Segoe UI', Arial, sans-serif; line-height:1.6; overflow-x:hidden; }
+  .topbar { position:sticky; top:0; z-index:50; display:flex; align-items:center; gap:12px; padding:10px 20px; background:rgba(7,9,13,.88); backdrop-filter:blur(10px); border-bottom:1px solid #1D2A3A; }
+  .topbar img { width:38px; height:38px; border-radius:10px; }
+  .topbar .name { font-weight:800; font-size:19px; letter-spacing:.5px; }
+  .topbar .name span { color:#FF4B3E; }
+  .topbar a.dlmini { margin-left:auto; background:#FF4B3E; color:#fff; text-decoration:none; font-weight:700; padding:8px 20px; border-radius:9px; font-size:15px; }
+  .hero { position:relative; text-align:center; padding:64px 18px 30px; background:radial-gradient(900px 480px at 50% -80px, rgba(38,92,160,.45), transparent 65%), radial-gradient(700px 380px at 85% 30px, rgba(255,75,62,.16), transparent 60%), linear-gradient(#0A1220, #07090D); }
+  .hero img.logo { width:158px; height:158px; border-radius:32px; box-shadow:0 18px 50px rgba(255,75,62,.28), 0 0 0 1px #2A3B52; }
+  .hero h1 { font-size:56px; letter-spacing:1px; margin-top:18px; line-height:1.08; }
+  .hero h1 span { color:#FF4B3E; }
+  .hero .tag { color:#9CC3EE; font-size:20px; margin-top:10px; }
+  .goal { display:inline-block; margin-top:18px; background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; padding:9px 20px; border-radius:999px; font-size:15px; }
+  .dlbig { display:inline-block; margin-top:28px; background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; text-decoration:none; font-weight:800; font-size:21px; padding:16px 46px; border-radius:14px; box-shadow:0 12px 34px rgba(229,50,36,.4); }
+  .free { color:#8AA0B5; font-size:14px; margin-top:10px; }
+  .stats { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:34px; }
+  .stat { background:rgba(16,24,36,.85); border:1px solid #22344C; border-radius:14px; padding:12px 22px; min-width:118px; }
+  .stat b { display:block; font-size:24px; color:#FFC93C; }
+  .stat span { font-size:13.5px; color:#9FB2C6; }
+  .wrap { max-width:920px; margin:0 auto; padding:10px 18px 70px; }
+  h2 { font-size:29px; margin:46px 0 14px; }
   h2 i { color:#FF4B3E; font-style:normal; }
   p.lead { color:#C4D2E0; font-size:17px; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:8px; }
-  .card { background:#141B24; border:1px solid #22303F; border-radius:14px; padding:18px; }
-  .card h3 { font-size:18px; margin-bottom:6px; color:#7FB2E8; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:14px; margin-top:10px; }
+  .card { background:linear-gradient(180deg,#141C28,#10161F); border:1px solid #22303F; border-radius:16px; padding:20px; }
+  .card h3 { font-size:18px; margin-bottom:6px; color:#8FC0F2; }
   .card p { color:#B9C8D6; font-size:15px; }
-  .maps { color:#C4D2E0; font-size:16px; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-top:10px; }
+  .shots figure { border-radius:18px; overflow:hidden; border:1px solid #26374E; background:#0D1420; }
+  .shots img { width:100%; display:block; }
+  .shots figcaption { padding:10px 14px; color:#9FB2C6; font-size:14px; }
+  .steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:14px; margin-top:10px; }
+  .step { background:#10161F; border:1px solid #22303F; border-radius:14px; padding:16px; }
+  .step b { display:inline-block; background:#FF4B3E; color:#fff; width:28px; height:28px; line-height:28px; text-align:center; border-radius:50%; margin-bottom:8px; }
+  .step p { color:#B9C8D6; font-size:15px; }
+  .maps { color:#C4D2E0; font-size:16.5px; }
   .maps b { color:#FFC93C; }
-  .faq { background:#10161E; border:1px solid #22303F; border-radius:14px; padding:20px 22px; margin-top:12px; }
-  .faq h3 { font-size:18px; color:#fff; margin-top:16px; }
+  .faq { background:#10161E; border:1px solid #22303F; border-radius:16px; padding:22px 24px; margin-top:12px; }
+  .faq h3 { font-size:18px; margin-top:16px; }
   .faq h3:first-child { margin-top:0; }
   .faq p { color:#B9C8D6; font-size:15.5px; margin-top:4px; }
-  footer { text-align:center; color:#63788C; font-size:14px; margin-top:48px; }
+  .cta { text-align:center; margin-top:52px; background:radial-gradient(600px 260px at 50% 0, rgba(38,92,160,.35), transparent 70%), #0C1320; border:1px solid #22344C; border-radius:20px; padding:34px 20px; }
+  .cta h2 { margin:0 0 8px; }
+  footer { text-align:center; color:#63788C; font-size:14px; margin-top:44px; }
   footer b { color:#B9C8D6; }
+  @media (max-width:560px){ .hero h1{ font-size:40px; } .hero .tag{ font-size:17px; } }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <img src="logo.png" alt="R7 E-SPORTS — Free Fire esports team app logo">
-    <h1>R7 <span>E-SPORTS</span></h1>
-    <p class="tag">The Free Fire Esports Team App — Roles. Playbook. Drills. One Plan.</p>
-    <div><span class="goal">🏆 Team Goal: Qualify for T1 &amp; FFMIC — Represent West Bengal</span></div>
-    <div><a class="dl" href="https://github.com/arjun408408/r7esports/releases/latest/download/R7-ESPORTS-v3.apk">⬇ Download the App (Android)</a></div>
-    <p class="free">Free • Android APK • Version 3.0 • Made by Nalox</p>
-  </header>
+<div class="topbar">
+  <img src="logo.png" alt="R7 E-SPORTS logo">
+  <div class="name">R7 <span>E-SPORTS</span></div>
+  <a class="dlmini" href="app.apk">⬇ Download</a>
+</div>
 
+<div class="hero">
+  <img class="logo" src="logo.png" alt="R7 E-SPORTS — Free Fire esports team app logo">
+  <h1>R7 <span>E-SPORTS</span></h1>
+  <p class="tag">The Free Fire Esports Team App — Roles. Playbook. Drills. One Plan.</p>
+  <div><span class="goal">🏆 Team Goal: Qualify for T1 &amp; FFMIC — Represent West Bengal</span></div>
+  <div><a class="dlbig" href="app.apk">⬇ Download the App — Free</a></div>
+  <p class="free">Android APK • Version 3.0 • 100% Free • Made by Nalox</p>
+  <div class="stats">
+    <div class="stat"><b>5</b><span>Pro Maps</span></div>
+    <div class="stat"><b>4</b><span>Fixed Roles</span></div>
+    <div class="stat"><b>3</b><span>Daily Drills</span></div>
+    <div class="stat"><b>340+</b><span>Marked Points</span></div>
+    <div class="stat"><b>₹0</b><span>Forever Free</span></div>
+  </div>
+</div>
+
+<div class="wrap">
   <h2>What is <i>R7 E-SPORTS?</i></h2>
   <p class="lead">R7 E-SPORTS is a free Android app for Free Fire esports teams who are tired of losing scrims because of zero coordination. Create your team, fix every player's role, plan rotations on real map boards, finish daily drills — and if a drill is missed, the app's alarm keeps ringing until it is done. Big teams win with a plan, not just stars. R7 E-SPORTS is that plan, in your pocket.</p>
+
+  <h2>Inside the App</h2>
+  <div class="shots">
+    <figure><img src="hero.jpg" alt="R7 E-SPORTS app home screen — Team Ruthless, team goal, drills and playbook"><figcaption>Team home — goal banner, drills progress and scrim schedule.</figcaption></figure>
+    <figure><img src="roles.jpg" alt="R7 E-SPORTS roles fixed — Rusher, 2nd Rusher, Sniper, 3rd Rusher"><figcaption>Roles fixed — every player knows their job before the match.</figcaption></figure>
+  </div>
 
   <h2>Features</h2>
   <div class="grid">
@@ -110,8 +149,19 @@
   <h2>Maps Covered</h2>
   <p class="maps"><b>Bermuda</b> • <b>Purgatory</b> • <b>Kalahari</b> • <b>NeXTerra</b> • <b>Solara</b> — every map with its own playbook board, info layers and saved plans.</p>
 
-  <h2>How to Get It</h2>
-  <p class="lead">Download the free Android APK from the button above, install it, sign in with Google, and create your team — or join your team with its code. Share the app with all four players and fix your roles before your next scrim. You can also comment <b>"APP"</b> on our Instagram promo video and we will send you this link.</p>
+  <h2>How to Install</h2>
+  <div class="steps">
+    <div class="step"><b>1</b><p>Tap the Download button — the app file (APK) downloads from this official page.</p></div>
+    <div class="step"><b>2</b><p>Open the file and tap Install. If your phone asks, allow "Install from browser" — this is normal for apps shared directly by creators.</p></div>
+    <div class="step"><b>3</b><p>Open R7 E-SPORTS and sign in with Google.</p></div>
+    <div class="step"><b>4</b><p>Create your team or join with a code — and send the app to all 4 players.</p></div>
+  </div>
+
+  <div class="cta">
+    <h2>Ready to Fix Your Team?</h2>
+    <p class="lead">Comment <b>"APP"</b> on our Instagram promo — or just download it right now.</p>
+    <a class="dlbig" href="app.apk">⬇ Get R7 E-SPORTS Free</a>
+  </div>
 
   <h2>FAQ</h2>
   <div class="faq">
