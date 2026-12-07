@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arjun408408.github.io/r7esports/sitemap.xml
