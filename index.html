@@ -68,6 +68,12 @@
   .goal { display:inline-block; margin-top:18px; background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; padding:9px 20px; border-radius:999px; font-size:15px; }
   .dlbig { display:inline-block; margin-top:28px; background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; text-decoration:none; font-weight:800; font-size:21px; padding:16px 46px; border-radius:14px; box-shadow:0 12px 34px rgba(229,50,36,.4); }
   .free { color:#8AA0B5; font-size:14px; margin-top:10px; }
+  .platforms { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; max-width:660px; margin:26px auto 0; text-align:left; }
+  .plat { background:linear-gradient(180deg,#141C28,#10161F); border:1px solid #22303F; border-radius:16px; padding:20px; }
+  .plat h3 { font-size:19px; margin-bottom:6px; color:#8FC0F2; }
+  .plat p { color:#B9C8D6; font-size:15px; }
+  .plat .dlcard { display:inline-block; margin-top:14px; background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; text-decoration:none; font-weight:800; font-size:16.5px; padding:11px 26px; border-radius:11px; box-shadow:0 8px 24px rgba(229,50,36,.35); }
+  .plat .soon { display:inline-block; margin-top:14px; background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; font-weight:700; font-size:15px; padding:9px 18px; border-radius:999px; }
   .stats { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin-top:34px; }
   .stat { background:rgba(16,24,36,.85); border:1px solid #22344C; border-radius:14px; padding:12px 22px; min-width:118px; }
   .stat b { display:block; font-size:24px; color:#FFC93C; }
@@ -115,6 +121,19 @@
   <div><span class="goal">🏆 Team Goal: Qualify for T1 &amp; FFMIC — Represent West Bengal</span></div>
   <div><a class="dlbig" href="app.apk">⬇ Download the App — Free</a></div>
   <p class="free">Android APK • Version 3.0 • 100% Free • Made by Nalox</p>
+  <div class="platforms">
+    <div class="plat">
+      <h3>🤖 For Android</h3>
+      <p>Download the official app now and fix your team today.</p>
+      <p style="margin-top:6px; color:#8AA0B5; font-size:14px;">Android 8+ • 66 MB</p>
+      <a class="dlcard" href="app.apk">⬇ Download for Android</a>
+    </div>
+    <div class="plat">
+      <h3>🍎 For iOS</h3>
+      <p>iOS version is in the works — coming soon! iPhone players, watch this page — the iOS release will be announced here first.</p>
+      <span class="soon">🚧 Coming Soon</span>
+    </div>
+  </div>
   <div class="stats">
     <div class="stat"><b>5</b><span>Pro Maps</span></div>
     <div class="stat"><b>4</b><span>Fixed Roles</span></div>
