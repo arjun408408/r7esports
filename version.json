@@ -1,1 +1,6 @@
-{"apkUrl":"https://arjun408408.github.io/r7esports/app.apk","notes":"v4.2.0: Community Chat, Support and Team Finding now really sync — messages and posts reach every player (before, they never left your own phone). Scrims rebuilt: banner cards with slots + countdown, full scrim pages with Updates, Rules and Results; hosts can edit a scrim and set the room ID & password any time. Tapping an update notification now opens the update check directly. The app also uses far less background data, and a message that cannot send is saved and sent automatically instead of being lost.","versionCode":7,"versionName":"4.2.0"}
+{
+"apkUrl": "https://arjun408408.github.io/r7esports/app.apk",
+"notes": "v4.2.1: Your team now comes back by itself \u2014 sign in with the same Google account after a reinstall or reset and your team, role and profile are restored, no create/join again. NEW: Sign out (in More) and Quit Team with clear warnings \u2014 leaders hand leadership to the longest-standing member. Community Chat gets a mute bell. If an earlier download ever said 'package appears to be invalid', please download again \u2014 that was a damaged download; this file is verified.",
+"versionCode": 8,
+"versionName": "4.2.1"
+}
