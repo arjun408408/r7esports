@@ -1,6 +1,1 @@
-{
-"apkUrl": "https://arjun408408.github.io/r7esports/app.apk",
-"notes": "v4.2.1: Your team now comes back by itself \u2014 sign in with the same Google account after a reinstall or reset and your team, role and profile are restored, no create/join again. NEW: Sign out (in More) and Quit Team with clear warnings \u2014 leaders hand leadership to the longest-standing member. Community Chat gets a mute bell. If an earlier download ever said 'package appears to be invalid', please download again \u2014 that was a damaged download; this file is verified.",
-"versionCode": 8,
-"versionName": "4.2.1"
-}
+{"apkUrl":"https://arjun408408.github.io/r7esports/app.apk","notes":"v4.3.0: Chat is INSTANT now — Community Chat, Support, Team Finding and group calls run on a new live server, fast at any hour of the day. Team create and join-by-code work any time too (no more daily server limit), and your existing team carries over by itself. NEW: Group Call button on the Team tab and inside the Playbook — ring the whole squad and share the Playbook screen inside the call, no Discord needed.","versionCode":9,"versionName":"4.3.0"}
