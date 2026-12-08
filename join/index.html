@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join a team on R7 E-SPORTS</title>
+<meta name="description" content="You were invited to a Free Fire team on R7 E-SPORTS. Open the app to join in one tap, or download it first.">
+<style>
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0A0C0F; color:#fff; }
+  .wrap { max-width:520px; margin:0 auto; padding:28px 20px 40px; }
+  h1 { font-size:24px; margin:10px 0 6px; }
+  p { color:#9AA4B2; line-height:1.5; font-size:15px; }
+  .card { background:#14181E; border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:18px; margin:16px 0; }
+  .btn { display:block; text-align:center; background:#2F7CF6; color:#fff; text-decoration:none; font-weight:800; padding:14px; border-radius:10px; margin:10px 0; }
+  .btn.alt { background:#1B2027; }
+  .small { font-size:12.5px; }
+  code { background:#1B2027; padding:2px 6px; border-radius:6px; word-break:break-all; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div style="font-size:34px">🏆</div>
+  <h1>You are invited to a team!</h1>
+  <p>Someone shared their R7 E-SPORTS team invite link with you. If the app is installed, it opens right on the join screen — sign in with Google and tap <b>Join team</b>.</p>
+
+  <div class="card">
+    <a class="btn" id="openApp" href="#">Open in the R7 E-SPORTS app</a>
+    <a class="btn alt" href="../app.apk">Download the app (APK)</a>
+    <p class="small">No app yet? Download and install it, sign in, then tap this invite link once more — or paste the link inside the app's Join screen. The team code also still works as a backup.</p>
+  </div>
+
+  <p class="small">Your invite token: <code id="tokenOut">…</code></p>
+  <p class="small">R7 E-SPORTS — drills, scrims, playbook and team calls for Free Fire squads. Made by Nalox.</p>
+</div>
+<script>
+  var params = new URLSearchParams(location.search);
+  var token = params.get('t') || '';
+  document.getElementById('tokenOut').textContent = token || '(open this page from the invite link)';
+  try { localStorage.setItem('r7InviteToken', token); } catch (e) {}
+  var appLink = 'r7esports://join?t=' + encodeURIComponent(token);
+  document.getElementById('openApp').setAttribute('href', appLink);
+  // If the app is installed, Android App Links normally open it
+  // before this page even renders. As a fallback, try the scheme
+  // once automatically; if nothing happens the buttons above stay.
+  if (token) { setTimeout(function(){ location.href = appLink; }, 600); }
+</script>
+</body>
+</html>
