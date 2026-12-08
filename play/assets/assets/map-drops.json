@@ -1,0 +1,387 @@
+{
+ "bermuda": {
+  "name": "Bermuda",
+  "drops": [
+   {
+    "id": "bm-peak",
+    "name": "Peak",
+    "zone": "Map Center",
+    "risk": "high",
+    "x": 58,
+    "y": 52,
+    "tip": "High-ground mansion hub with constant opening fights \u2014 land on the roof first and stay close for early revival."
+   },
+   {
+    "id": "bm-clock",
+    "name": "Clock Tower",
+    "zone": "West-Center",
+    "risk": "high",
+    "x": 33,
+    "y": 62,
+    "tip": "Dense CQC loot and nearby Vending Machine; grab MP40/UMP/shotgun and carry Gloo Walls before crossing the square."
+   },
+   {
+    "id": "bm-factory",
+    "name": "Factory",
+    "zone": "South-Center",
+    "risk": "high",
+    "x": 44,
+    "y": 71,
+    "tip": "Iconic roof and hangar clash; clear upper catwalks before looting ground crates."
+   },
+   {
+    "id": "bm-mill",
+    "name": "Mill",
+    "zone": "Northeast",
+    "risk": "high",
+    "x": 72,
+    "y": 29,
+    "tip": "Elevated northern hot drop with rich tier loot and zip-line exits toward River Mouth."
+   },
+   {
+    "id": "bm-bima",
+    "name": "Bimasakti Strip",
+    "zone": "Center",
+    "risk": "medium",
+    "x": 42,
+    "y": 45,
+    "tip": "Central crossroads between Peak and Clock Tower \u2014 great for third-partying early winners."
+   },
+   {
+    "id": "bm-shipyard",
+    "name": "Shipyard",
+    "zone": "North",
+    "risk": "medium",
+    "x": 40,
+    "y": 17,
+    "tip": "Open container yard with plentiful squad loot; watch zip lines and nearby hill snipers."
+   },
+   {
+    "id": "bm-pochinok",
+    "name": "Pochinok",
+    "zone": "South",
+    "risk": "medium",
+    "x": 57,
+    "y": 73,
+    "tip": "Steady mid-risk town with tight house cover and clean rotations north."
+   },
+   {
+    "id": "bm-mars",
+    "name": "Mars Electric",
+    "zone": "Far South",
+    "risk": "low",
+    "x": 52,
+    "y": 86,
+    "tip": "Calm warehouse complex full of loot and FF Coins for full squad Vending Machine upgrades."
+   },
+   {
+    "id": "bm-cape",
+    "name": "Cape Town",
+    "zone": "Far East",
+    "risk": "low",
+    "x": 93,
+    "y": 51,
+    "tip": "Peaceful coastal houses ideal for safe early gearing before zip-lining inland."
+   },
+   {
+    "id": "bm-sentosa",
+    "name": "Sentosa",
+    "zone": "Southeast Island",
+    "risk": "low",
+    "x": 84,
+    "y": 82,
+    "tip": "Quiet island loaded with loot; cross bridges or zip lines early to avoid getting gatekept."
+   }
+  ]
+ },
+ "purgatory": {
+  "name": "Purgatory",
+  "drops": [
+   {
+    "id": "pg-brasilia",
+    "name": "Brasilia",
+    "zone": "Center",
+    "risk": "high",
+    "x": 52,
+    "y": 51,
+    "tip": "Purgatory\u2019s hottest town \u2014 land on high-ground houses and control the central hill."
+   },
+   {
+    "id": "pg-central",
+    "name": "Central",
+    "zone": "East-Center",
+    "risk": "high",
+    "x": 39,
+    "y": 79,
+    "tip": "Major urban compound with reliable Vending Machine access and intense early duels."
+   },
+   {
+    "id": "pg-fields",
+    "name": "Fields",
+    "zone": "Southeast",
+    "risk": "medium",
+    "x": 61,
+    "y": 37,
+    "tip": "Open farmland with barn cover \u2014 carry ARs/marksman rifles and Gloo Walls."
+   },
+   {
+    "id": "pg-marble",
+    "name": "Marbleworks",
+    "zone": "Southwest",
+    "risk": "medium",
+    "x": 18,
+    "y": 41,
+    "tip": "Solid mid-risk industrial drop with abundant loot and quick vehicle exits."
+   },
+   {
+    "id": "pg-ski",
+    "name": "Ski Lodge",
+    "zone": "North",
+    "risk": "medium",
+    "x": 86,
+    "y": 39,
+    "tip": "Elevated snowy lodge offering calm squad gearing and downhill zip lines."
+   },
+   {
+    "id": "pg-lumber",
+    "name": "Lumber Mill",
+    "zone": "South",
+    "risk": "medium",
+    "x": 72,
+    "y": 80,
+    "tip": "Compact southern mill with decent loot and fast access to river crossings."
+   },
+   {
+    "id": "pg-moat",
+    "name": "Moathouse",
+    "zone": "Northwest Island",
+    "risk": "low",
+    "x": 56,
+    "y": 15,
+    "tip": "Quiet northwestern island \u2014 gear up safely, then rotate early across the bridge."
+   },
+   {
+    "id": "pg-forge",
+    "name": "Forge",
+    "zone": "Far South",
+    "risk": "low",
+    "x": 87,
+    "y": 52,
+    "tip": "Peaceful edge drop ideal for rank pushing and full FF Coin farming."
+   }
+  ]
+ },
+ "kalahari": {
+  "name": "Kalahari",
+  "drops": [
+   {
+    "id": "kl-refinery",
+    "name": "Refinery",
+    "zone": "Center",
+    "risk": "high",
+    "x": 41,
+    "y": 52,
+    "tip": "Kalahari\u2019s #1 hot drop: vertical platforms and zip lines reward fast SMG/shotgun play."
+   },
+   {
+    "id": "kl-command",
+    "name": "Command Post",
+    "zone": "North",
+    "risk": "high",
+    "x": 62,
+    "y": 67,
+    "tip": "Military plateau packed with high-tier gear and sweeping cliff sightlines."
+   },
+   {
+    "id": "kl-bayfront",
+    "name": "Bayfront",
+    "zone": "Northwest",
+    "risk": "medium",
+    "x": 56,
+    "y": 34,
+    "tip": "Coastal town with dense rooftops and fast rotations toward Refinery."
+   },
+   {
+    "id": "kl-council",
+    "name": "Council Hall",
+    "zone": "East",
+    "risk": "medium",
+    "x": 73,
+    "y": 23,
+    "tip": "Spacious hall with strong loot and mid-risk early engagements."
+   },
+   {
+    "id": "kl-confinement",
+    "name": "Confinement",
+    "zone": "Northeast",
+    "risk": "medium",
+    "x": 80,
+    "y": 35,
+    "tip": "Walled prison compound great for tight CQC and safe mid-game positioning."
+   },
+   {
+    "id": "kl-foundation",
+    "name": "Foundation",
+    "zone": "Southwest",
+    "risk": "medium",
+    "x": 30,
+    "y": 34,
+    "tip": "Elevated ruin drop with solid cover and clean sightlines over western roads."
+   },
+   {
+    "id": "kl-sub",
+    "name": "The Sub",
+    "zone": "South",
+    "risk": "low",
+    "x": 45,
+    "y": 80,
+    "tip": "Grounded submarine monument \u2014 rich squad loot with easy southern escapes."
+   },
+   {
+    "id": "kl-santa",
+    "name": "Santa Catarina",
+    "zone": "Southeast",
+    "risk": "low",
+    "x": 77,
+    "y": 52,
+    "tip": "Quiet ship-and-village edge drop for safe rank-push starts."
+   }
+  ]
+ },
+ "nexterra": {
+  "name": "NeXTerra",
+  "drops": [
+   {
+    "id": "nx-intellect",
+    "name": "Intellect Center",
+    "zone": "North-Center",
+    "risk": "high",
+    "x": 44,
+    "y": 14,
+    "tip": "High-traffic central complex with fast indoor fights and nearby portals."
+   },
+   {
+    "id": "nx-farmtopia",
+    "name": "Farmtopia",
+    "zone": "East",
+    "risk": "high",
+    "x": 38,
+    "y": 52,
+    "tip": "Modern greenhouse domes packed with weapons and smooth flanking routes."
+   },
+   {
+    "id": "nx-zipway",
+    "name": "Zipway",
+    "zone": "Center",
+    "risk": "high",
+    "x": 64,
+    "y": 51,
+    "tip": "Zip-line hub connecting the entire map \u2014 expect constant mid-game traffic."
+   },
+   {
+    "id": "nx-deca",
+    "name": "Deca Square",
+    "zone": "South-Center",
+    "risk": "medium",
+    "x": 54,
+    "y": 76,
+    "tip": "Symmetric plaza with quick Vending Machine access and crisp CQC angles."
+   },
+   {
+    "id": "nx-plazaria",
+    "name": "Plazaria",
+    "zone": "West",
+    "risk": "medium",
+    "x": 37,
+    "y": 67,
+    "tip": "Balanced commercial district with solid squad loot and moderate early risk."
+   },
+   {
+    "id": "nx-grav",
+    "name": "Grav Labs",
+    "zone": "Southwest",
+    "risk": "medium",
+    "x": 16,
+    "y": 70,
+    "tip": "Low-gravity zone enabling huge jump-shots \u2014 bring high-mobility SMGs or shotguns."
+   },
+   {
+    "id": "nx-museum",
+    "name": "Museum",
+    "zone": "Northwest",
+    "risk": "low",
+    "x": 21,
+    "y": 34,
+    "tip": "Clean indoor halls with generous loot and safer opening minutes."
+   },
+   {
+    "id": "nx-rust",
+    "name": "Rust Town",
+    "zone": "Southeast",
+    "risk": "low",
+    "x": 86,
+    "y": 52,
+    "tip": "Quieter industrial edge drop ideal for gathering coins before rotating via portals."
+   }
+  ]
+ },
+ "solara": {
+  "name": "Solara",
+  "drops": [
+   {
+    "id": "sl-hub",
+    "name": "The Hub",
+    "zone": "Center",
+    "risk": "high",
+    "x": 50,
+    "y": 50,
+    "tip": "Central rail crossroads with intense early action and instant rail exits in every direction."
+   },
+   {
+    "id": "sl-tv",
+    "name": "TV Tower",
+    "zone": "North-Center",
+    "risk": "high",
+    "x": 50,
+    "y": 50,
+    "tip": "High-ground broadcast hill giving commanding sightlines over surrounding rail lines."
+   },
+   {
+    "id": "sl-studio",
+    "name": "Studio",
+    "zone": "West",
+    "risk": "high",
+    "x": 50,
+    "y": 50,
+    "tip": "Dense soundstages built for SMG/shotgun skirmishes and fast FF Coin farming."
+   },
+   {
+    "id": "sl-bloom",
+    "name": "Bloomtown",
+    "zone": "East",
+    "risk": "medium",
+    "x": 50,
+    "y": 50,
+    "tip": "Balanced residential town with steady loot and quick slide-rail rotations."
+   },
+   {
+    "id": "sl-eco",
+    "name": "Eco Drain",
+    "zone": "South",
+    "risk": "medium",
+    "x": 50,
+    "y": 50,
+    "tip": "Industrial channel offering solid squad gear with lower early lobby pressure."
+   },
+   {
+    "id": "sl-bayside",
+    "name": "Bayside & Aquarium",
+    "zone": "Coast",
+    "risk": "low",
+    "x": 50,
+    "y": 50,
+    "tip": "Calmer waterfront start to gear up cleanly before riding rails into mid-game circles."
+   }
+  ]
+ }
+}
