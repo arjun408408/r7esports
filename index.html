@@ -124,6 +124,34 @@
   .dlbig { display:inline-block; margin-top:16px; background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; text-decoration:none; font-weight:800; font-size:20px; padding:15px 44px; border-radius:14px; box-shadow:0 12px 34px rgba(229,50,36,.4); }
   footer.site { text-align:center; color:#63788C; font-size:14px; margin-top:44px; }
   footer.site b { color:#B9C8D6; }
+  .rev-summary { display:flex; align-items:center; gap:18px; flex-wrap:wrap; background:linear-gradient(180deg,#141C28,#10161F); border:1px solid #22303F; border-radius:16px; padding:20px 22px; margin-top:10px; }
+  .rev-summary .big { font-size:42px; font-weight:800; color:#FFC93C; line-height:1; }
+  .rev-summary .stars { color:#FFC93C; font-size:22px; letter-spacing:2px; line-height:1.2; }
+  .rev-summary .count { color:#9FB2C6; font-size:15px; }
+  .rev-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:14px; }
+  .rev-card { background:#10161F; border:1px solid #22303F; border-radius:16px; padding:18px; }
+  .rev-card .who { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+  .rev-card .who b { font-size:16px; color:#E8EEF4; }
+  .rev-card .when { color:#63788C; font-size:13px; }
+  .rev-card .rstars { color:#FFC93C; letter-spacing:2px; font-size:16px; margin:4px 0 6px; }
+  .rev-card p { color:#B9C8D6; font-size:15px; overflow-wrap:break-word; }
+  .rev-empty { background:#10161F; border:1px dashed #22303F; border-radius:16px; padding:26px; text-align:center; color:#9FB2C6; font-size:16px; margin-top:14px; }
+  .rev-empty b { color:#E8EEF4; }
+  .rev-form { background:linear-gradient(180deg,#141C28,#10161F); border:1px solid #22303F; border-radius:16px; padding:22px; margin-top:14px; }
+  .rev-form label { display:block; font-size:14px; font-weight:700; color:#8FC0F2; margin:14px 0 6px; }
+  .rev-form label:first-child { margin-top:0; }
+  .rev-form input[type="text"], .rev-form textarea { width:100%; background:#0B111C; border:1px solid #22303F; border-radius:10px; color:#E8EEF4; font-family:inherit; font-size:15.5px; padding:11px 13px; }
+  .rev-form input[type="text"]:focus, .rev-form textarea:focus { outline:none; border-color:#2A4A73; }
+  .rev-form textarea { min-height:96px; resize:vertical; }
+  .rev-form .chars { color:#63788C; font-size:12.5px; text-align:right; margin-top:4px; }
+  .starpick { display:flex; gap:4px; }
+  .starpick button { background:none; border:none; cursor:pointer; color:#33465E; font-size:32px; line-height:1; padding:2px; }
+  .starpick button.on { color:#FFC93C; }
+  .rev-submit { margin-top:16px; background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; border:none; font-weight:800; font-size:16.5px; padding:12px 30px; border-radius:11px; cursor:pointer; box-shadow:0 8px 24px rgba(229,50,36,.35); font-family:inherit; }
+  .rev-submit:disabled { opacity:.55; cursor:default; box-shadow:none; }
+  .rev-msg { margin-top:12px; font-size:15px; min-height:1.2em; }
+  .rev-msg.ok { color:#3DDC74; }
+  .rev-msg.err { color:#FF4B3E; }
   @media (max-width:680px){
     .hero-inner { flex-direction:column; text-align:center; }
     .hero .tag, .hero .sub { margin-left:auto; margin-right:auto; }
@@ -291,10 +319,169 @@
     <p>R7 E-SPORTS was made by Nalox for Team Ruthless, a Free Fire esports team from West Bengal, India, whose goal is to qualify for T1 and FFMIC and represent West Bengal.</p>
   </div>
 
+  <h2 id="reviews"><span class="small">Reviews</span>What players <i>say</i></h2>
+  <div class="rev-summary">
+    <div class="big" id="revAvg">&ndash;</div>
+    <div>
+      <div class="stars" id="revAvgStars">&#9734;&#9734;&#9734;&#9734;&#9734;</div>
+      <div class="count" id="revCount">Loading reviews&hellip;</div>
+    </div>
+  </div>
+  <div class="rev-list" id="revList"></div>
+  <div class="rev-empty" id="revEmpty" hidden>&#11088; No reviews yet &mdash; <b>be the first to review</b> R7 E-SPORTS. Tell other teams how it runs for you.</div>
+
+  <form class="rev-form" id="revForm" novalidate>
+    <label for="revName">Your name *</label>
+    <input type="text" id="revName" maxlength="60" autocomplete="name" placeholder="e.g. Rohit &mdash; Team Blaze">
+    <label>Your rating *</label>
+    <div class="starpick" id="revStars" role="radiogroup" aria-label="Star rating">
+      <button type="button" data-v="1" aria-label="1 star">&#9733;</button>
+      <button type="button" data-v="2" aria-label="2 stars">&#9733;</button>
+      <button type="button" data-v="3" aria-label="3 stars">&#9733;</button>
+      <button type="button" data-v="4" aria-label="4 stars">&#9733;</button>
+      <button type="button" data-v="5" aria-label="5 stars">&#9733;</button>
+    </div>
+    <label for="revText">Your review *</label>
+    <textarea id="revText" maxlength="500" placeholder="What did R7 E-SPORTS change for your team? (max 500 characters, no links please)"></textarea>
+    <div class="chars"><span id="revChars">0</span>/500</div>
+    <button class="rev-submit" id="revSubmit" type="submit">Post Review</button>
+    <div class="rev-msg" id="revMsg" role="status"></div>
+  </form>
+
   <footer class="site">
     <p><b>R7 E-SPORTS</b> — the Free Fire esports team app by <b>Team Ruthless</b>.</p>
     <p>Made by Nalox • Free Fire is a trademark of Garena. This is a fan-made team tool, not an official Garena product.</p>
   </footer>
 </div>
+<script>
+(function(){
+  var BASE = 'https://r7-e-sports-2026-default-rtdb.asia-southeast1.firebasedatabase.app';
+  var listEl = document.getElementById('revList');
+  var emptyEl = document.getElementById('revEmpty');
+  var avgEl = document.getElementById('revAvg');
+  var avgStarsEl = document.getElementById('revAvgStars');
+  var countEl = document.getElementById('revCount');
+
+  function starStr(n){
+    var s = '', full = Math.round(n), i;
+    for (i = 1; i <= 5; i++) { s += (i <= full) ? '\u2605' : '\u2606'; }
+    return s;
+  }
+
+  function render(reviews){
+    listEl.textContent = '';
+    if (!reviews.length){
+      avgEl.textContent = '\u2013';
+      avgStarsEl.textContent = starStr(0);
+      countEl.textContent = 'No reviews yet';
+      emptyEl.hidden = false;
+      return;
+    }
+    emptyEl.hidden = true;
+    var sum = 0;
+    reviews.forEach(function(r){ sum += r.stars; });
+    var avg = sum / reviews.length;
+    avgEl.textContent = avg.toFixed(1);
+    avgStarsEl.textContent = starStr(avg);
+    countEl.textContent = reviews.length + (reviews.length === 1 ? ' review' : ' reviews') + ' from players';
+    reviews.slice(0, 12).forEach(function(r){
+      var card = document.createElement('div'); card.className = 'rev-card';
+      var who = document.createElement('div'); who.className = 'who';
+      var b = document.createElement('b'); b.textContent = r.name;
+      var when = document.createElement('span'); when.className = 'when';
+      var d = new Date(r.ts);
+      when.textContent = isNaN(d.getTime()) ? '' : d.toLocaleDateString('en-IN', { day:'numeric', month:'short', year:'numeric' });
+      who.appendChild(b); who.appendChild(when);
+      var st = document.createElement('div'); st.className = 'rstars'; st.textContent = starStr(r.stars);
+      var p = document.createElement('p'); p.textContent = r.text;
+      card.appendChild(who); card.appendChild(st); card.appendChild(p);
+      listEl.appendChild(card);
+    });
+  }
+
+  function load(){
+    fetch(BASE + '/siteReviews.json')
+      .then(function(res){ if (!res.ok) throw new Error('load'); return res.json(); })
+      .then(function(data){
+        var arr = [];
+        if (data){
+          Object.keys(data).forEach(function(k){
+            var r = data[k];
+            if (r && typeof r.name === 'string' && typeof r.text === 'string' &&
+                typeof r.stars === 'number' && r.stars >= 1 && r.stars <= 5){
+              arr.push(r);
+            }
+          });
+        }
+        arr.sort(function(a, b){ return (b.ts || 0) - (a.ts || 0); });
+        render(arr);
+      })
+      .catch(function(){
+        countEl.textContent = 'Reviews could not load \u2014 check your connection.';
+      });
+  }
+
+  var form = document.getElementById('revForm');
+  var nameEl = document.getElementById('revName');
+  var textEl = document.getElementById('revText');
+  var charsEl = document.getElementById('revChars');
+  var msgEl = document.getElementById('revMsg');
+  var submitBtn = document.getElementById('revSubmit');
+  var pickEl = document.getElementById('revStars');
+  var picked = 0;
+
+  function paintPick(){
+    Array.prototype.forEach.call(pickEl.children, function(btn, i){
+      btn.classList.toggle('on', i < picked);
+    });
+  }
+  pickEl.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('button') : null;
+    if (!btn) return;
+    picked = parseInt(btn.getAttribute('data-v'), 10) || 0;
+    paintPick();
+  });
+  textEl.addEventListener('input', function(){ charsEl.textContent = textEl.value.length; });
+
+  function showMsg(txt, ok){
+    msgEl.textContent = txt;
+    msgEl.className = 'rev-msg ' + (ok ? 'ok' : 'err');
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = nameEl.value.trim();
+    var text = textEl.value.trim();
+    if (!name){ showMsg('Please write your name.', false); nameEl.focus(); return; }
+    if (name.length > 60){ showMsg('Name is too long (max 60 characters).', false); return; }
+    if (!picked){ showMsg('Please tap a star rating.', false); return; }
+    if (!text){ showMsg('Please write your review.', false); textEl.focus(); return; }
+    if (text.length > 500){ showMsg('Review is too long (max 500 characters).', false); return; }
+    if (/(https?:\/\/|www\.|\.(com|net|org|gg)\b)/i.test(text) || /(https?:\/\/|www\.)/i.test(name)){
+      showMsg('Links are not allowed in reviews.', false); return;
+    }
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Posting\u2026';
+    fetch(BASE + '/siteReviews.json', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name: name, stars: picked, text: text, ts: Date.now() })
+    }).then(function(res){
+      if (!res.ok) throw new Error('post');
+      return res.json();
+    }).then(function(){
+      showMsg('\u2705 Thank you! Your review is live below.', true);
+      submitBtn.textContent = 'Review Posted';
+      load();
+    }).catch(function(){
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Post Review';
+      showMsg('Could not post \u2014 check your connection and try again.', false);
+    });
+  });
+
+  load();
+})();
+</script>
 </body>
 </html>
