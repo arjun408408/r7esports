@@ -1,10 +1,15 @@
 [
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.teamruthless.r7sports.r7_sports",
-      "sha256_cert_fingerprints": ["08:82:33:E1:99:64:93:4D:F7:66:B6:A6:D2:F6:DE:49:94:A3:EC:0D:75:5D:15:A0:59:64:74:71:85:92:57:8A"]
+    {
+        "relation": [
+            "delegate_permission/common.handle_all_urls"
+        ],
+        "target": {
+            "namespace": "android_app",
+            "package_name": "com.teamruthless.r7sports.r7_sports",
+            "sha256_cert_fingerprints": [
+                "08:82:33:E1:99:64:93:4D:F7:66:B6:A6:D2:F6:DE:49:94:A3:EC:0D:75:5D:15:A0:59:64:74:71:85:92:57:8A",
+                "3C:BB:AC:11:AC:A1:43:2B:B9:91:2F:80:FE:54:5D:8F:5A:E4:A9:61:2D:0B:78:B4:E5:49:9E:68:1D:CC:31:F0"
+            ]
+        }
     }
-  }
 ]

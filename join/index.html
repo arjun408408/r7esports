@@ -1,48 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Join a team on R7 E-SPORTS</title>
-<meta name="description" content="You were invited to a Free Fire team on R7 E-SPORTS. Open the app to join in one tap, or download it first.">
+<meta name="description" content="You were invited to a Free Fire team on R7 E-SPORTS. Open the app to join, or get it on the Play Store / download the APK first.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" type="image/png" href="../logo.png">
 <style>
-  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:#0A0C0F; color:#fff; }
-  .wrap { max-width:520px; margin:0 auto; padding:28px 20px 40px; }
-  h1 { font-size:24px; margin:10px 0 6px; }
-  p { color:#9AA4B2; line-height:1.5; font-size:15px; }
-  .card { background:#14181E; border:1px solid rgba(255,255,255,.08); border-radius:14px; padding:18px; margin:16px 0; }
-  .btn { display:block; text-align:center; background:#2F7CF6; color:#fff; text-decoration:none; font-weight:800; padding:14px; border-radius:10px; margin:10px 0; }
-  .btn.alt { background:#1B2027; }
-  .small { font-size:12.5px; }
-  code { background:#1B2027; padding:2px 6px; border-radius:6px; word-break:break-all; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#07090D; color:#E8EEF4; font-family:'Segoe UI', Arial, sans-serif; line-height:1.65; }
+  .hero { padding:44px 18px 10px; background:radial-gradient(700px 380px at 50% -80px, rgba(38,92,160,.45), transparent 65%), radial-gradient(500px 300px at 85% 30px, rgba(255,75,62,.16), transparent 60%), linear-gradient(#0A1220, #07090D); }
+  .wrap { max-width:520px; margin:0 auto; padding:0 18px 48px; }
+  .brand { display:flex; align-items:center; gap:12px; }
+  .brand img { width:52px; height:52px; border-radius:14px; box-shadow:0 10px 30px rgba(255,75,62,.28), 0 0 0 1px #2A3B52; }
+  .brand .name { font-weight:800; font-size:22px; letter-spacing:.5px; }
+  .brand .name span { color:#FF4B3E; }
+  h1 { font-size:32px; line-height:1.15; margin:26px 0 8px; }
+  h1 span { color:#FF4B3E; }
+  p { color:#B9C8D6; font-size:16px; }
+  .card { background:linear-gradient(180deg,#141C28,#10161F); border:1px solid #22303F; border-radius:16px; padding:22px; margin:20px 0 14px; }
+  .btn { display:block; text-align:center; text-decoration:none; font-weight:800; font-size:17px; padding:14px 20px; border-radius:12px; margin:10px 0; }
+  .btn.primary { background:linear-gradient(180deg,#FF5A4C,#E53224); color:#fff; box-shadow:0 10px 28px rgba(229,50,36,.38); }
+  .btn.alt { background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; }
+  .btn.disabled { opacity:.5; pointer-events:none; }
+  .small { font-size:13.5px; color:#8AA0B5; }
+  .tokenbox { background:#0B111C; border:1px dashed #2A4A73; border-radius:12px; padding:14px 16px; margin:14px 0; }
+  .tokenbox .label { font-size:12.5px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; color:#8FC0F2; margin-bottom:6px; }
+  .tokenrow { display:flex; align-items:center; gap:10px; }
+  .tokenrow code { flex:1; font-size:16px; color:#FFC93C; word-break:break-all; }
+  .copybtn { flex:none; background:#12233A; border:1px solid #2A4A73; color:#BFD9F5; font-family:inherit; font-weight:700; font-size:14px; padding:8px 16px; border-radius:9px; cursor:pointer; }
+  .copybtn:active { background:#1A3355; }
+  .copymsg { min-height:1.3em; font-size:14px; color:#3DDC74; margin-top:6px; }
+  footer { text-align:center; color:#63788C; font-size:14px; margin-top:28px; }
+  footer b { color:#B9C8D6; }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <div style="font-size:34px">🏆</div>
-  <h1>You are invited to a team!</h1>
-  <p>Someone shared their R7 E-SPORTS team invite link with you. If the app is installed, it opens right on the join screen — sign in with Google and tap <b>Join team</b>.</p>
+<div class="hero">
+  <div class="wrap" style="padding-bottom:0;">
+    <div class="brand">
+      <img src="../logo.png" alt="R7 E-SPORTS logo">
+      <div class="name">R7 <span>E-SPORTS</span></div>
+    </div>
+    <h1>You are invited to a <span>team!</span></h1>
+    <p>Someone shared their R7 E-SPORTS team invite link with you. Tap below to open it in the app — sign in with Google and tap <b>Join team</b>. No app yet? Get it first, then tap this invite link once more.</p>
+  </div>
+</div>
 
+<div class="wrap">
   <div class="card">
-    <a class="btn" id="openApp" href="#">Open in the R7 E-SPORTS app</a>
-    <a class="btn alt" href="../app.apk" download="R7-ESPORTS.apk">Download the app (APK)</a>
-    <p class="small">No app yet? Download and install it, sign in, then tap this invite link once more — or paste the link inside the app's Join screen. The team code also still works as a backup.</p>
+    <a class="btn primary" id="openApp" href="#">Open in R7 App</a>
+    <a class="btn alt" href="https://play.google.com/apps/testing/com.teamruthless.r7sports.r7_sports">Get it on Play Store</a>
+    <a class="btn alt" href="https://r7esports.xyz/app.apk" download="R7-ESPORTS.apk">Download APK</a>
+    <p class="small">App already installed but this page opened instead of the app? Tap <b>Open in R7 App</b> above — or copy your invite code below and paste it on the app's Join screen.</p>
   </div>
 
-  <p class="small">Your invite token: <code id="tokenOut">…</code></p>
-  <p class="small">R7 E-SPORTS — drills, scrims, playbook and team calls for Free Fire squads. Made by Nalox.</p>
+  <div class="tokenbox">
+    <div class="label">Your invite code</div>
+    <div class="tokenrow">
+      <code id="tokenOut">…</code>
+      <button class="copybtn" id="copyBtn" type="button">Copy</button>
+    </div>
+    <div class="copymsg" id="copyMsg" role="status"></div>
+    <p class="small">Paste this code inside the app if the link does not open it directly.</p>
+  </div>
+
+  <noscript><p class="small">JavaScript is off, so your invite code cannot be shown here. Open this link in the R7 E-SPORTS app, or get the app from the buttons above and paste the full invite link on the Join screen.</p></noscript>
+
+  <footer>R7 E-SPORTS — drills, scrims, playbook and team calls for Free Fire squads.<br>Made by <b>Nalox</b> for Team Ruthless.</footer>
 </div>
+
 <script>
-  var params = new URLSearchParams(location.search);
-  var token = params.get('t') || '';
-  document.getElementById('tokenOut').textContent = token || '(open this page from the invite link)';
-  try { localStorage.setItem('r7InviteToken', token); } catch (e) {}
-  var appLink = 'r7esports://join?t=' + encodeURIComponent(token);
-  document.getElementById('openApp').setAttribute('href', appLink);
-  // If the app is installed, Android App Links normally open it
-  // before this page even renders. As a fallback, try the scheme
-  // once automatically; if nothing happens the buttons above stay.
-  if (token) { setTimeout(function(){ location.href = appLink; }, 600); }
+  (function () {
+    var params = new URLSearchParams(location.search);
+    var token = params.get('t') || '';
+    var tokenOut = document.getElementById('tokenOut');
+    var openApp = document.getElementById('openApp');
+    var copyBtn = document.getElementById('copyBtn');
+    var copyMsg = document.getElementById('copyMsg');
+
+    if (token) {
+      tokenOut.textContent = token;
+      try { localStorage.setItem('r7InviteToken', token); } catch (e) {}
+      // Custom-scheme fallback fires ONLY when the user taps the
+      // button — this page never auto-redirects.
+      openApp.setAttribute('href', 'r7esports://join?t=' + encodeURIComponent(token));
+    } else {
+      tokenOut.textContent = '(no invite code in this link)';
+      openApp.setAttribute('href', 'r7esports://join');
+      copyBtn.disabled = true;
+      copyBtn.classList.add('disabled');
+    }
+
+    copyBtn.addEventListener('click', function () {
+      if (!token) { return; }
+      function done() { copyMsg.textContent = 'Copied! Paste it in the app.'; }
+      function fail() { copyMsg.textContent = 'Copy failed — long-press the code to copy it manually.'; }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(token).then(done, fail);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = token;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy') ? done() : fail(); } catch (e) { fail(); }
+        document.body.removeChild(ta);
+      }
+    });
+  })();
 </script>
 </body>
 </html>
