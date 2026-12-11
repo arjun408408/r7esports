@@ -1,387 +1,629 @@
 {
- "bermuda": {
-  "name": "Bermuda",
-  "drops": [
-   {
-    "id": "bm-peak",
-    "name": "Peak",
-    "zone": "Map Center",
-    "risk": "high",
-    "x": 58,
-    "y": 52,
-    "tip": "High-ground mansion hub with constant opening fights \u2014 land on the roof first and stay close for early revival."
-   },
-   {
-    "id": "bm-clock",
-    "name": "Clock Tower",
-    "zone": "West-Center",
-    "risk": "high",
-    "x": 33,
-    "y": 62,
-    "tip": "Dense CQC loot and nearby Vending Machine; grab MP40/UMP/shotgun and carry Gloo Walls before crossing the square."
-   },
-   {
-    "id": "bm-factory",
-    "name": "Factory",
-    "zone": "South-Center",
-    "risk": "high",
-    "x": 44,
-    "y": 71,
-    "tip": "Iconic roof and hangar clash; clear upper catwalks before looting ground crates."
-   },
-   {
-    "id": "bm-mill",
-    "name": "Mill",
-    "zone": "Northeast",
-    "risk": "high",
-    "x": 72,
-    "y": 29,
-    "tip": "Elevated northern hot drop with rich tier loot and zip-line exits toward River Mouth."
-   },
-   {
-    "id": "bm-bima",
-    "name": "Bimasakti Strip",
-    "zone": "Center",
-    "risk": "medium",
-    "x": 42,
-    "y": 45,
-    "tip": "Central crossroads between Peak and Clock Tower \u2014 great for third-partying early winners."
-   },
-   {
-    "id": "bm-shipyard",
-    "name": "Shipyard",
-    "zone": "North",
-    "risk": "medium",
-    "x": 40,
-    "y": 17,
-    "tip": "Open container yard with plentiful squad loot; watch zip lines and nearby hill snipers."
-   },
-   {
-    "id": "bm-pochinok",
-    "name": "Pochinok",
-    "zone": "South",
-    "risk": "medium",
-    "x": 57,
-    "y": 73,
-    "tip": "Steady mid-risk town with tight house cover and clean rotations north."
-   },
-   {
-    "id": "bm-mars",
-    "name": "Mars Electric",
-    "zone": "Far South",
-    "risk": "low",
-    "x": 52,
-    "y": 86,
-    "tip": "Calm warehouse complex full of loot and FF Coins for full squad Vending Machine upgrades."
-   },
-   {
-    "id": "bm-cape",
-    "name": "Cape Town",
-    "zone": "Far East",
-    "risk": "low",
-    "x": 93,
-    "y": 51,
-    "tip": "Peaceful coastal houses ideal for safe early gearing before zip-lining inland."
-   },
-   {
-    "id": "bm-sentosa",
-    "name": "Sentosa",
-    "zone": "Southeast Island",
-    "risk": "low",
-    "x": 84,
-    "y": 82,
-    "tip": "Quiet island loaded with loot; cross bridges or zip lines early to avoid getting gatekept."
-   }
-  ]
- },
- "purgatory": {
-  "name": "Purgatory",
-  "drops": [
-   {
-    "id": "pg-brasilia",
-    "name": "Brasilia",
-    "zone": "Center",
-    "risk": "high",
-    "x": 52,
-    "y": 51,
-    "tip": "Purgatory\u2019s hottest town \u2014 land on high-ground houses and control the central hill."
-   },
-   {
-    "id": "pg-central",
-    "name": "Central",
-    "zone": "East-Center",
-    "risk": "high",
-    "x": 39,
-    "y": 79,
-    "tip": "Major urban compound with reliable Vending Machine access and intense early duels."
-   },
-   {
-    "id": "pg-fields",
-    "name": "Fields",
-    "zone": "Southeast",
-    "risk": "medium",
-    "x": 61,
-    "y": 37,
-    "tip": "Open farmland with barn cover \u2014 carry ARs/marksman rifles and Gloo Walls."
-   },
-   {
-    "id": "pg-marble",
-    "name": "Marbleworks",
-    "zone": "Southwest",
-    "risk": "medium",
-    "x": 18,
-    "y": 41,
-    "tip": "Solid mid-risk industrial drop with abundant loot and quick vehicle exits."
-   },
-   {
-    "id": "pg-ski",
-    "name": "Ski Lodge",
-    "zone": "North",
-    "risk": "medium",
-    "x": 86,
-    "y": 39,
-    "tip": "Elevated snowy lodge offering calm squad gearing and downhill zip lines."
-   },
-   {
-    "id": "pg-lumber",
-    "name": "Lumber Mill",
-    "zone": "South",
-    "risk": "medium",
-    "x": 72,
-    "y": 80,
-    "tip": "Compact southern mill with decent loot and fast access to river crossings."
-   },
-   {
-    "id": "pg-moat",
-    "name": "Moathouse",
-    "zone": "Northwest Island",
-    "risk": "low",
-    "x": 56,
-    "y": 15,
-    "tip": "Quiet northwestern island \u2014 gear up safely, then rotate early across the bridge."
-   },
-   {
-    "id": "pg-forge",
-    "name": "Forge",
-    "zone": "Far South",
-    "risk": "low",
-    "x": 87,
-    "y": 52,
-    "tip": "Peaceful edge drop ideal for rank pushing and full FF Coin farming."
-   }
-  ]
- },
- "kalahari": {
-  "name": "Kalahari",
-  "drops": [
-   {
-    "id": "kl-refinery",
-    "name": "Refinery",
-    "zone": "Center",
-    "risk": "high",
-    "x": 41,
-    "y": 52,
-    "tip": "Kalahari\u2019s #1 hot drop: vertical platforms and zip lines reward fast SMG/shotgun play."
-   },
-   {
-    "id": "kl-command",
-    "name": "Command Post",
-    "zone": "North",
-    "risk": "high",
-    "x": 62,
-    "y": 67,
-    "tip": "Military plateau packed with high-tier gear and sweeping cliff sightlines."
-   },
-   {
-    "id": "kl-bayfront",
-    "name": "Bayfront",
-    "zone": "Northwest",
-    "risk": "medium",
-    "x": 56,
-    "y": 34,
-    "tip": "Coastal town with dense rooftops and fast rotations toward Refinery."
-   },
-   {
-    "id": "kl-council",
-    "name": "Council Hall",
-    "zone": "East",
-    "risk": "medium",
-    "x": 73,
-    "y": 23,
-    "tip": "Spacious hall with strong loot and mid-risk early engagements."
-   },
-   {
-    "id": "kl-confinement",
-    "name": "Confinement",
-    "zone": "Northeast",
-    "risk": "medium",
-    "x": 80,
-    "y": 35,
-    "tip": "Walled prison compound great for tight CQC and safe mid-game positioning."
-   },
-   {
-    "id": "kl-foundation",
-    "name": "Foundation",
-    "zone": "Southwest",
-    "risk": "medium",
-    "x": 30,
-    "y": 34,
-    "tip": "Elevated ruin drop with solid cover and clean sightlines over western roads."
-   },
-   {
-    "id": "kl-sub",
-    "name": "The Sub",
-    "zone": "South",
-    "risk": "low",
-    "x": 45,
-    "y": 80,
-    "tip": "Grounded submarine monument \u2014 rich squad loot with easy southern escapes."
-   },
-   {
-    "id": "kl-santa",
-    "name": "Santa Catarina",
-    "zone": "Southeast",
-    "risk": "low",
-    "x": 77,
-    "y": 52,
-    "tip": "Quiet ship-and-village edge drop for safe rank-push starts."
-   }
-  ]
- },
- "nexterra": {
-  "name": "NeXTerra",
-  "drops": [
-   {
-    "id": "nx-intellect",
-    "name": "Intellect Center",
-    "zone": "North-Center",
-    "risk": "high",
-    "x": 44,
-    "y": 14,
-    "tip": "High-traffic central complex with fast indoor fights and nearby portals."
-   },
-   {
-    "id": "nx-farmtopia",
-    "name": "Farmtopia",
-    "zone": "East",
-    "risk": "high",
-    "x": 38,
-    "y": 52,
-    "tip": "Modern greenhouse domes packed with weapons and smooth flanking routes."
-   },
-   {
-    "id": "nx-zipway",
-    "name": "Zipway",
-    "zone": "Center",
-    "risk": "high",
-    "x": 64,
-    "y": 51,
-    "tip": "Zip-line hub connecting the entire map \u2014 expect constant mid-game traffic."
-   },
-   {
-    "id": "nx-deca",
-    "name": "Deca Square",
-    "zone": "South-Center",
-    "risk": "medium",
-    "x": 54,
-    "y": 76,
-    "tip": "Symmetric plaza with quick Vending Machine access and crisp CQC angles."
-   },
-   {
-    "id": "nx-plazaria",
-    "name": "Plazaria",
-    "zone": "West",
-    "risk": "medium",
-    "x": 37,
-    "y": 67,
-    "tip": "Balanced commercial district with solid squad loot and moderate early risk."
-   },
-   {
-    "id": "nx-grav",
-    "name": "Grav Labs",
-    "zone": "Southwest",
-    "risk": "medium",
-    "x": 16,
-    "y": 70,
-    "tip": "Low-gravity zone enabling huge jump-shots \u2014 bring high-mobility SMGs or shotguns."
-   },
-   {
-    "id": "nx-museum",
-    "name": "Museum",
-    "zone": "Northwest",
-    "risk": "low",
-    "x": 21,
-    "y": 34,
-    "tip": "Clean indoor halls with generous loot and safer opening minutes."
-   },
-   {
-    "id": "nx-rust",
-    "name": "Rust Town",
-    "zone": "Southeast",
-    "risk": "low",
-    "x": 86,
-    "y": 52,
-    "tip": "Quieter industrial edge drop ideal for gathering coins before rotating via portals."
-   }
-  ]
- },
- "solara": {
-  "name": "Solara",
-  "drops": [
-   {
-    "id": "sl-hub",
-    "name": "The Hub",
-    "zone": "Center",
-    "risk": "high",
-    "x": 50,
-    "y": 50,
-    "tip": "Central rail crossroads with intense early action and instant rail exits in every direction."
-   },
-   {
-    "id": "sl-tv",
-    "name": "TV Tower",
-    "zone": "North-Center",
-    "risk": "high",
-    "x": 50,
-    "y": 50,
-    "tip": "High-ground broadcast hill giving commanding sightlines over surrounding rail lines."
-   },
-   {
-    "id": "sl-studio",
-    "name": "Studio",
-    "zone": "West",
-    "risk": "high",
-    "x": 50,
-    "y": 50,
-    "tip": "Dense soundstages built for SMG/shotgun skirmishes and fast FF Coin farming."
-   },
-   {
-    "id": "sl-bloom",
-    "name": "Bloomtown",
-    "zone": "East",
-    "risk": "medium",
-    "x": 50,
-    "y": 50,
-    "tip": "Balanced residential town with steady loot and quick slide-rail rotations."
-   },
-   {
-    "id": "sl-eco",
-    "name": "Eco Drain",
-    "zone": "South",
-    "risk": "medium",
-    "x": 50,
-    "y": 50,
-    "tip": "Industrial channel offering solid squad gear with lower early lobby pressure."
-   },
-   {
-    "id": "sl-bayside",
-    "name": "Bayside & Aquarium",
-    "zone": "Coast",
-    "risk": "low",
-    "x": 50,
-    "y": 50,
-    "tip": "Calmer waterfront start to gear up cleanly before riding rails into mid-game circles."
-   }
-  ]
- }
+  "bermuda": {
+    "name": "Bermuda",
+    "drops": [
+      {
+        "id": "bm-peak",
+        "name": "Peak",
+        "zone": "Map Center",
+        "risk": "high",
+        "enemies": "The most contested drop on Bermuda — expect several squads on the roof most games; a quiet Peak is rare.",
+        "x": 58,
+        "y": 52,
+        "tip": "High-ground mansion hub with constant opening fights — land on the roof first and stay close for early revival.",
+        "enemiesHi": "बरमूडा का सबसे ज़्यादा लड़ा जाने वाला ड्रॉप — ज़्यादातर गेमों में छत पर कई स्क्वाड की उम्मीद रखो; शांत पीक दुर्लभ है।",
+        "enemiesBn": "বারমুডার সবচেয়ে বেশি লড়াই হওয়া ড্রপ — বেশিরভাগ গেমে ছাদে কয়েকটা স্কোয়াড আশা করো; শান্ত পিক বিরল।",
+        "tipHi": "ऊँची जगह पर मेंशन हब, लगातार शुरुआती लड़ाइयों के साथ — पहले छत पर उतरो और शुरुआती रिवाइवल के लिए पास-पास रहो।",
+        "tipBn": "উঁচু জায়গায় ম্যানশন হাব, অনবরত শুরুর লড়াইসহ — আগে ছাদে নামো এবং শুরুর রিভাইভালের জন্য কাছাকাছি থাকো।"
+      },
+      {
+        "id": "bm-clock",
+        "name": "Clock Tower",
+        "zone": "West-Center",
+        "risk": "high",
+        "enemies": "A magnet for aggressive squads — expect company in the tower and the square in most lobbies.",
+        "x": 33,
+        "y": 62,
+        "tip": "Dense CQC loot and nearby Vending Machine; grab MP40/UMP/shotgun and carry Gloo Walls before crossing the square.",
+        "enemiesHi": "आक्रामक स्क्वाडों के लिए चुंबक — ज़्यादातर लॉबी में टावर और चौक में साथ की उम्मीद रखो।",
+        "enemiesBn": "আক্রমণাত্মক স্কোয়াডদের জন্য চুম্বক — বেশিরভাগ লবিতে টাওয়ার আর চত্বরে সঙ্গ আশা করো।",
+        "tipHi": "घना सीक्यूसी लूट और पास में वेंडिंग मशीन; चौक पार करने से पहले MP40, UMP या शॉटगन पकड़ो और ग्लू वॉल साथ रखो।",
+        "tipBn": "ঘন সিকিউসি লুট আর কাছাকাছি ভেন্ডিং মেশিন; চত্বর পার হওয়ার আগে MP40, UMP বা শটগান ধরো আর গ্লু ওয়াল সঙ্গে রাখো।"
+      },
+      {
+        "id": "bm-factory",
+        "name": "Factory",
+        "zone": "South-Center",
+        "risk": "high",
+        "enemies": "Roof fighters land here every game — expect at least one rival squad racing you to the catwalks.",
+        "x": 44,
+        "y": 71,
+        "tip": "Iconic roof and hangar clash; clear upper catwalks before looting ground crates.",
+        "enemiesHi": "छत पर लड़ने वाले हर गेम यहाँ उतरते हैं — कम से कम एक प्रतिद्वंद्वी स्क्वाड कैटवॉक तक तुमसे रेस करेगी।",
+        "enemiesBn": "ছাদে লড়া দল প্রতিটা গেমে এখানে নামে — অন্তত একটা প্রতিদ্বন্দ্বী স্কোয়াড ক্যাটওয়াক পর্যন্ত তোমার সঙ্গে রেস করবে।",
+        "tipHi": "प्रसिद्ध छत और हैंगर की भिड़ंत; ज़मीन के क्रेट लूटने से पहले ऊपरी कैटवॉक साफ़ करो।",
+        "tipBn": "বিখ্যাত ছাদ আর হ্যাঙ্গারের সংঘর্ষ; মাটির ক্রেট লুট করার আগে উপরের ক্যাটওয়াক পরিষ্কার করো।"
+      },
+      {
+        "id": "bm-mill",
+        "name": "Mill",
+        "zone": "Northeast",
+        "risk": "high",
+        "enemies": "Popular with high-tier loot hunters — expect one or two squads contesting the platforms.",
+        "x": 72,
+        "y": 29,
+        "tip": "Elevated northern hot drop with rich tier loot and zip-line exits toward River Mouth.",
+        "enemiesHi": "हाई-टियर लूट के शिकारियों में लोकप्रिय — एक या दो स्क्वाड प्लेटफ़ॉर्म के लिए लड़ेंगी।",
+        "enemiesBn": "হাই-টিয়ার লুট শিকারিদের কাছে জনপ্রিয় — এক বা দুটো স্কোয়াড প্ল্যাটফর্মের জন্য লড়বে।",
+        "tipHi": "ऊँचा उत्तरी हॉट ड्रॉप, भरपूर टियर लूट और रिवर माउथ की ओर ज़िप-लाइन निकास के साथ।",
+        "tipBn": "উঁচু উত্তরের হট ড্রপ, প্রচুর টিয়ার লুট আর রিভার মাউথের দিকে জিপ-লাইন বেরোনোর পথসহ।"
+      },
+      {
+        "id": "bm-bima",
+        "name": "Bimasakti Strip",
+        "zone": "Center",
+        "risk": "medium",
+        "enemies": "You may land alone, but Peak and Clock Tower winners rotate through — expect visitors within minutes.",
+        "x": 42,
+        "y": 45,
+        "tip": "Central crossroads between Peak and Clock Tower — great for third-partying early winners.",
+        "enemiesHi": "तुम अकेले उतर सकते हो, लेकिन पीक और क्लॉक टावर के विजेता यहाँ से घूमकर आते हैं — मिनटों में मेहमानों की उम्मीद रखो।",
+        "enemiesBn": "তুমি একা নামতে পারো, কিন্তু পিক আর ক্লক টাওয়ারের বিজয়ীরা এখান দিয়ে ঘুরে আসে — মিনিটের মধ্যে অতিথি আশা করো।",
+        "tipHi": "पीक और क्लॉक टावर के बीच केंद्रीय चौराहा — शुरुआती विजेताओं पर थर्ड-पार्टी के लिए बेहतरीन।",
+        "tipBn": "পিক আর ক্লক টাওয়ারের মাঝে কেন্দ্রীয় মোড় — শুরুর বিজয়ীদের উপর থার্ড-পার্টির জন্য দারুণ।"
+      },
+      {
+        "id": "bm-shipyard",
+        "name": "Shipyard",
+        "zone": "North",
+        "risk": "medium",
+        "enemies": "Usually one rival squad at most; the bigger threat is snipers on the hills after looting.",
+        "x": 40,
+        "y": 17,
+        "tip": "Open container yard with plentiful squad loot; watch zip lines and nearby hill snipers.",
+        "enemiesHi": "आमतौर पर ज़्यादा से ज़्यादा एक प्रतिद्वंद्वी स्क्वाड; बड़ा ख़तरा लूट के बाद पहाड़ियों पर बैठे स्नाइपर हैं।",
+        "enemiesBn": "সাধারণত সর্বোচ্চ একটা প্রতিদ্বন্দ্বী স্কোয়াড; বড় হুমকি হলো লুটের পর পাহাড়ে বসা স্নাইপাররা।",
+        "tipHi": "खुला कंटेनर यार्ड, भरपूर स्क्वाड लूट के साथ; ज़िप लाइन और पास की पहाड़ी के स्नाइपरों पर नज़र रखो।",
+        "tipBn": "খোলা কন্টেইনার ইয়ার্ড, প্রচুর স্কোয়াড লুটসহ; জিপ লাইন আর কাছের পাহাড়ের স্নাইপারদের দিকে নজর রাখো।"
+      },
+      {
+        "id": "bm-pochinok",
+        "name": "Pochinok",
+        "zone": "South",
+        "risk": "medium",
+        "enemies": "Often uncontested or shared with one squad — houses give both sides room to disengage.",
+        "x": 57,
+        "y": 73,
+        "tip": "Steady mid-risk town with tight house cover and clean rotations north.",
+        "enemiesHi": "अक्सर कोई लड़ाई नहीं या एक स्क्वाड के साथ साझा — घर दोनों तरफ को अलग होने की जगह देते हैं।",
+        "enemiesBn": "প্রায়ই কোনো লড়াই হয় না অথবা একটা স্কোয়াডের সঙ্গে ভাগ — ঘরগুলো দুই পক্ষকেই সরে যাওয়ার জায়গা দেয়।",
+        "tipHi": "स्थिर मध्यम-जोखिम वाला शहर, सटे हुए घरों का कवर और उत्तर की ओर साफ़ रोटेशन के साथ।",
+        "tipBn": "স্থিতিশীল মাঝারি-ঝুঁকির শহর, গায়ে-লাগা ঘরের কভার আর উত্তরে পরিষ্কার রোটেশনসহ।"
+      },
+      {
+        "id": "bm-mars",
+        "name": "Mars Electric",
+        "zone": "Far South",
+        "risk": "low",
+        "enemies": "Rarely contested early — most lobbies leave the far south empty; watch for late rotations instead.",
+        "x": 52,
+        "y": 86,
+        "tip": "Calm warehouse complex full of loot and FF Coins for full squad Vending Machine upgrades.",
+        "enemiesHi": "शुरुआत में शायद ही कोई लड़ाई — ज़्यादातर लॉबी सुदूर दक्षिण खाली छोड़ देती हैं; इसके बजाय देर से आने वाले रोटेशन पर नज़र रखो।",
+        "enemiesBn": "শুরুতে প্রায় লড়াই হয় না — বেশিরভাগ লবি দূর দক্ষিণ খালি রাখে; বদলে দেরিতে আসা রোটেশনের দিকে নজর রাখো।",
+        "tipHi": "शांत वेयरहाउस परिसर, लूट और FF कॉइन से भरा — पूरी स्क्वाड के वेंडिंग मशीन अपग्रेड के लिए।",
+        "tipBn": "শান্ত গুদাম কমপ্লেক্স, লুট আর FF কয়েনে ভরা — পুরো স্কোয়াডের ভেন্ডিং মেশিন আপগ্রেডের জন্য।"
+      },
+      {
+        "id": "bm-cape",
+        "name": "Cape Town",
+        "zone": "Far East",
+        "risk": "low",
+        "enemies": "One of the quietest starts on the map — an enemy squad here is the exception.",
+        "x": 93,
+        "y": 51,
+        "tip": "Peaceful coastal houses ideal for safe early gearing before zip-lining inland.",
+        "enemiesHi": "मैप की सबसे शांत शुरुआतों में से एक — यहाँ दुश्मन स्क्वाड अपवाद है।",
+        "enemiesBn": "ম্যাপের সবচেয়ে শান্ত শুরুগুলোর একটা — এখানে শত্রু স্কোয়াড ব্যতিক্রম।",
+        "tipHi": "शांत तटीय घर — अंदर की ओर ज़िप-लाइन लेने से पहले सुरक्षित शुरुआती तैयारी के लिए आदर्श।",
+        "tipBn": "শান্ত উপকূলের ঘর — ভিতরের দিকে জিপ-লাইন নেওয়ার আগে নিরাপদ শুরুর প্রস্তুতির জন্য আদর্শ।"
+      },
+      {
+        "id": "bm-sentosa",
+        "name": "Sentosa",
+        "zone": "Southeast Island",
+        "risk": "low",
+        "enemies": "Usually quiet on landing; the danger is teams gatekeeping the bridges when you cross.",
+        "x": 84,
+        "y": 82,
+        "tip": "Quiet island loaded with loot; cross bridges or zip lines early to avoid getting gatekept.",
+        "enemiesHi": "उतरने पर आमतौर पर शांत; ख़तरा है पार करते समय पुलों पर गेटकीप करने वाली टीमें।",
+        "enemiesBn": "নামার সময় সাধারণত শান্ত; বিপদ হলো পার হওয়ার সময় ব্রিজে গেটকিপ করা টিমগুলো।",
+        "tipHi": "लूट से भरा शांत द्वीप; गेटकीप से बचने के लिए पुल या ज़िप लाइन जल्दी पार करो।",
+        "tipBn": "লুটে ভরা শান্ত দ্বীপ; গেটকিপ এড়াতে ব্রিজ বা জিপ লাইন তাড়াতাড়ি পার হও।"
+      },
+      {
+        "id": "bm-kotatua",
+        "name": "Kota Tua",
+        "zone": "East-Center",
+        "risk": "medium",
+        "enemies": "Light early company at most — the real pressure comes from Peak squads pushing down later.",
+        "x": 72,
+        "y": 62,
+        "tip": "Old-town houses south-east of the Peak mansion — steady loot, then rotate up into Peak from the east side.",
+        "enemiesHi": "शुरुआत में हल्की संगत ही ज़्यादा से ज़्यादा — असली दबाव बाद में नीचे धकेलने वाली पीक स्क्वाडों से आता है।",
+        "enemiesBn": "শুরুতে হালকা সঙ্গই সর্বোচ্চ — আসল চাপ আসে পরে নিচে ঠেলে আসা পিক স্কোয়াডদের থেকে।",
+        "tipHi": "पीक मेंशन के दक्षिण-पूर्व पुराने शहर के घर — स्थिर लूट, फिर पूर्व की तरफ से ऊपर पीक में घूमो।",
+        "tipBn": "পিক ম্যানশনের দক্ষিণ-পূর্বে পুরনো শহরের ঘর — স্থির লুট, তারপর পূর্ব দিক দিয়ে উপরে পিকে ঘোরো।"
+      },
+      {
+        "id": "bm-hangar",
+        "name": "Hangar",
+        "zone": "West",
+        "risk": "medium",
+        "enemies": "Sometimes shared with one squad; fights start when both sides push the same hangar.",
+        "x": 27,
+        "y": 50,
+        "tip": "Big hangars and an open strip — loot the hangars fast and take the road east to Clock Tower or Peak.",
+        "enemiesHi": "कभी-कभी एक स्क्वाड के साथ साझा; लड़ाई तब शुरू होती है जब दोनों तरफ एक ही हैंगर पर धावा बोलती हैं।",
+        "enemiesBn": "মাঝে মাঝে একটা স্কোয়াডের সঙ্গে ভাগ; লড়াই শুরু হয় যখন দুই পক্ষ একই হ্যাঙ্গারে ধাওয়া দেয়।",
+        "tipHi": "बड़े हैंगर और एक खुली स्ट्रिप — हैंगर तेज़ी से लूटो और पूर्व की रोड से क्लॉक टावर या पीक जाओ।",
+        "tipBn": "বড় হ্যাঙ্গার আর একটা খোলা স্ট্রিপ — হ্যাঙ্গার দ্রুত লুট করো আর পূর্বের রোড ধরে ক্লক টাওয়ার বা পিকে যাও।"
+      }
+    ]
+  },
+  "purgatory": {
+    "name": "Purgatory",
+    "drops": [
+      {
+        "id": "pg-brasilia",
+        "name": "Brasilia",
+        "zone": "Center",
+        "risk": "high",
+        "enemies": "Purgatory's busiest town — expect multiple squads fighting for the hill houses.",
+        "x": 52,
+        "y": 51,
+        "tip": "Purgatory’s hottest town — land on high-ground houses and control the central hill.",
+        "enemiesHi": "परगेटरी का सबसे व्यस्त शहर — पहाड़ी घरों के लिए कई स्क्वाडों की लड़ाई की उम्मीद रखो।",
+        "enemiesBn": "পারগেটরির সবচেয়ে ব্যস্ত শহর — পাহাড়ি ঘরগুলোর জন্য একাধিক স্কোয়াডের লড়াই আশা করো।",
+        "tipHi": "परगेटरी का सबसे हॉट शहर — ऊँची जगह वाले घरों पर उतरो और केंद्रीय पहाड़ी पर कंट्रोल रखो।",
+        "tipBn": "পারগেটরির সবচেয়ে হট শহর — উঁচু জায়গার ঘরগুলোতে নামো আর কেন্দ্রীয় পাহাড়ের নিয়ন্ত্রণ রাখো।"
+      },
+      {
+        "id": "pg-central",
+        "name": "Central",
+        "zone": "East-Center",
+        "risk": "high",
+        "enemies": "Expect early duels in most games — squads land here for the loot and the Vending Machine.",
+        "x": 39,
+        "y": 79,
+        "tip": "Major urban compound with reliable Vending Machine access and intense early duels.",
+        "enemiesHi": "ज़्यादातर गेमों में शुरुआती द्वंद्व की उम्मीद रखो — स्क्वाड लूट और वेंडिंग मशीन के लिए यहाँ उतरती हैं।",
+        "enemiesBn": "বেশিরভাগ গেমে শুরুর দ্বন্দ্ব আশা করো — স্কোয়াডগুলো লুট আর ভেন্ডিং মেশিনের জন্য এখানে নামে।",
+        "tipHi": "बड़ा शहरी परिसर, भरोसेमंद वेंडिंग मशीन पहुँच और तीव्र शुरुआती द्वंद्व के साथ।",
+        "tipBn": "বড় শহুরে কম্পাউন্ড, নির্ভরযোগ্য ভেন্ডিং মেশিন সুবিধা আর তীব্র শুরুর দ্বন্দ্বসহ।"
+      },
+      {
+        "id": "pg-fields",
+        "name": "Fields",
+        "zone": "Southeast",
+        "risk": "medium",
+        "enemies": "Usually one squad nearby; open ground means third parties spot you early — keep moving.",
+        "x": 61,
+        "y": 37,
+        "tip": "Open farmland with barn cover — carry ARs/marksman rifles and Gloo Walls.",
+        "enemiesHi": "आमतौर पर पास में एक स्क्वाड; खुली ज़मीन का मतलब थर्ड पार्टी तुम्हें जल्दी देख लेती है — चलते रहो।",
+        "enemiesBn": "সাধারণত কাছাকাছি একটা স্কোয়াড; খোলা জমি মানে থার্ড পার্টি তোমাকে তাড়াতাড়ি দেখে ফেলে — চলতে থাকো।",
+        "tipHi": "खुली खेती की ज़मीन, खलिहान के कवर के साथ — AR, मार्क्समैन राइफ़ल और ग्लू वॉल साथ रखो।",
+        "tipBn": "খোলা খেতের জমি, গোলাঘরের কভারসহ — AR, মার্কসম্যান রাইফেল আর গ্লু ওয়াল সঙ্গে রাখো।"
+      },
+      {
+        "id": "pg-marble",
+        "name": "Marbleworks",
+        "zone": "Southwest",
+        "risk": "medium",
+        "enemies": "Light-to-moderate company; most fights happen at the exits, not on landing.",
+        "x": 18,
+        "y": 41,
+        "tip": "Solid mid-risk industrial drop with abundant loot and quick vehicle exits.",
+        "enemiesHi": "हल्की से मध्यम संगत; ज़्यादातर लड़ाइयाँ निकास पर होती हैं, उतरने पर नहीं।",
+        "enemiesBn": "হালকা থেকে মাঝারি সঙ্গ; বেশিরভাগ লড়াই বেরোনোর পথে হয়, নামার সময় নয়।",
+        "tipHi": "ठोस मध्यम-जोखिम औद्योगिक ड्रॉप, भरपूर लूट और तेज़ गाड़ी निकास के साथ।",
+        "tipBn": "শক্ত মাঝারি-ঝুঁকির শিল্প ড্রপ, প্রচুর লুট আর দ্রুত গাড়ি বেরোনোর পথসহ।"
+      },
+      {
+        "id": "pg-ski",
+        "name": "Ski Lodge",
+        "zone": "North",
+        "risk": "medium",
+        "enemies": "Often a calm landing; a second squad sometimes shares the lodge — check the zip lines.",
+        "x": 86,
+        "y": 39,
+        "tip": "Elevated snowy lodge offering calm squad gearing and downhill zip lines.",
+        "enemiesHi": "अक्सर शांत लैंडिंग; कभी-कभी दूसरी स्क्वाड लॉज साझा करती है — ज़िप लाइन जाँचो।",
+        "enemiesBn": "প্রায়ই শান্ত ল্যান্ডিং; মাঝে মাঝে দ্বিতীয় স্কোয়াড লজ ভাগ করে — জিপ লাইন দেখে নাও।",
+        "tipHi": "ऊँचा बर्फ़ीला लॉज — शांत स्क्वाड तैयारी और ढलान की ओर ज़िप लाइन देता है।",
+        "tipBn": "উঁচু তুষারময় লজ — শান্ত স্কোয়াড প্রস্তুতি আর ঢালের দিকে জিপ লাইন দেয়।"
+      },
+      {
+        "id": "pg-lumber",
+        "name": "Lumber Mill",
+        "zone": "South",
+        "risk": "medium",
+        "enemies": "Usually quiet or one rival squad; river crossings nearby draw passers-by.",
+        "x": 72,
+        "y": 80,
+        "tip": "Compact southern mill with decent loot and fast access to river crossings.",
+        "enemiesHi": "आमतौर पर शांत या एक प्रतिद्वंद्वी स्क्वाड; पास के नदी पार करने के रास्ते राहगीरों को खींचते हैं।",
+        "enemiesBn": "সাধারণত শান্ত অথবা একটা প্রতিদ্বন্দ্বী স্কোয়াড; কাছের নদী পারাপার পথচারীদের টানে।",
+        "tipHi": "छोटी दक्षिणी मिल, ठीक-ठाक लूट और नदी पार करने के रास्तों तक तेज़ पहुँच के साथ।",
+        "tipBn": "ছোট দক্ষিণের মিল, মোটামুটি লুট আর নদী পারাপারের পথে দ্রুত পৌঁছানোর সুবিধাসহ।"
+      },
+      {
+        "id": "pg-moat",
+        "name": "Moathouse",
+        "zone": "Northwest Island",
+        "risk": "low",
+        "enemies": "Rarely contested — the island deters most squads; your fight is the bridge rotation.",
+        "x": 56,
+        "y": 15,
+        "tip": "Quiet northwestern island — gear up safely, then rotate early across the bridge.",
+        "enemiesHi": "शायद ही कोई लड़ाई — द्वीप ज़्यादातर स्क्वाडों को रोकता है; तुम्हारी लड़ाई पुल वाला रोटेशन है।",
+        "enemiesBn": "প্রায় লড়াই হয় না — দ্বীপটা বেশিরভাগ স্কোয়াডকে ঠেকায়; তোমার লড়াই হলো ব্রিজের রোটেশন।",
+        "tipHi": "शांत उत्तर-पश्चिमी द्वीप — सुरक्षित तैयारी करो, फिर पुल के पार जल्दी रोटेट करो।",
+        "tipBn": "শান্ত উত্তর-পশ্চিমের দ্বীপ — নিরাপদে প্রস্তুত হও, তারপর ব্রিজ পার হয়ে তাড়াতাড়ি রোটেট করো।"
+      },
+      {
+        "id": "pg-forge",
+        "name": "Forge",
+        "zone": "Far South",
+        "risk": "low",
+        "enemies": "One of Purgatory's safest starts — enemies usually arrive only with the zone.",
+        "x": 87,
+        "y": 52,
+        "tip": "Peaceful edge drop ideal for rank pushing and full FF Coin farming.",
+        "enemiesHi": "परगेटरी की सबसे सुरक्षित शुरुआतों में से एक — दुश्मन आमतौर पर सिर्फ़ ज़ोन के साथ आते हैं।",
+        "enemiesBn": "পারগেটরির সবচেয়ে নিরাপদ শুরুগুলোর একটা — শত্রুরা সাধারণত শুধু জোনের সঙ্গেই আসে।",
+        "tipHi": "शांत किनारे का ड्रॉप — रैंक पुश और पूरी FF कॉइन फ़ार्मिंग के लिए आदर्श।",
+        "tipBn": "শান্ত কিনারার ড্রপ — র‌্যাঙ্ক পুশ আর পুরো FF কয়েন ফার্মিংয়ের জন্য আদর্শ।"
+      }
+    ]
+  },
+  "kalahari": {
+    "name": "Kalahari",
+    "drops": [
+      {
+        "id": "kl-refinery",
+        "name": "Refinery",
+        "zone": "Center",
+        "risk": "high",
+        "enemies": "Kalahari's #1 hot drop — expect several squads on the platforms from the first second.",
+        "x": 41,
+        "y": 52,
+        "tip": "Kalahari’s #1 hot drop: vertical platforms and zip lines reward fast SMG/shotgun play.",
+        "enemiesHi": "कालाहारी का नंबर 1 हॉट ड्रॉप — पहले सेकंड से प्लेटफ़ॉर्म पर कई स्क्वाडों की उम्मीद रखो।",
+        "enemiesBn": "কালাহারির নম্বর ১ হট ড্রপ — প্রথম সেকেন্ড থেকেই প্ল্যাটফর্মে কয়েকটা স্কোয়াড আশা করো।",
+        "tipHi": "कालाहारी का नंबर 1 हॉट ड्रॉप: खड़े प्लेटफ़ॉर्म और ज़िप लाइन तेज़ SMG और शॉटगन खेल को इनाम देते हैं।",
+        "tipBn": "কালাহারির নম্বর ১ হট ড্রপ: খাড়া প্ল্যাটফর্ম আর জিপ লাইন দ্রুত SMG আর শটগান খেলাকে পুরস্কৃত করে।"
+      },
+      {
+        "id": "kl-command",
+        "name": "Command Post",
+        "zone": "North",
+        "risk": "high",
+        "enemies": "Expect company most games — squads race for the high-tier gear and the cliff edge.",
+        "x": 62,
+        "y": 67,
+        "tip": "Military plateau packed with high-tier gear and sweeping cliff sightlines.",
+        "enemiesHi": "ज़्यादातर गेमों में संगत की उम्मीद रखो — स्क्वाड हाई-टियर सामान और चट्टान के किनारे के लिए रेस करती हैं।",
+        "enemiesBn": "বেশিরভাগ গেমে সঙ্গ আশা করো — স্কোয়াডগুলো হাই-টিয়ার সরঞ্জাম আর খাড়া পাহাড়ের কিনারার জন্য রেস করে।",
+        "tipHi": "सैन्य पठार, हाई-टियर सामान और चट्टान की दूर तक की नज़र-रेखाओं से भरा।",
+        "tipBn": "সামরিক মালভূমি, হাই-টিয়ার সরঞ্জাম আর খাড়া পাহাড়ের দূরবর্তী দৃষ্টিরেখায় ভরা।"
+      },
+      {
+        "id": "kl-bayfront",
+        "name": "Bayfront",
+        "zone": "Northwest",
+        "risk": "medium",
+        "enemies": "Moderate company; rooftop fights are common when a second squad lands.",
+        "x": 56,
+        "y": 34,
+        "tip": "Coastal town with dense rooftops and fast rotations toward Refinery.",
+        "enemiesHi": "मध्यम संगत; दूसरी स्क्वाड उतरे तो छत की लड़ाइयाँ आम हैं।",
+        "enemiesBn": "মাঝারি সঙ্গ; দ্বিতীয় স্কোয়াড নামলে ছাদের লড়াই সাধারণ ব্যাপার।",
+        "tipHi": "तटीय शहर, घनी छतों और रिफ़ाइनरी की ओर तेज़ रोटेशन के साथ।",
+        "tipBn": "উপকূলের শহর, ঘন ছাদ আর রিফাইনারির দিকে দ্রুত রোটেশনসহ।"
+      },
+      {
+        "id": "kl-council",
+        "name": "Council Hall",
+        "zone": "East",
+        "risk": "medium",
+        "enemies": "Often shared with one squad — the hall is big enough that both can loot, then clash.",
+        "x": 73,
+        "y": 23,
+        "tip": "Spacious hall with strong loot and mid-risk early engagements.",
+        "enemiesHi": "अक्सर एक स्क्वाड के साथ साझा — हॉल इतना बड़ा है कि दोनों लूट सकती हैं, फिर भिड़ सकती हैं।",
+        "enemiesBn": "প্রায়ই একটা স্কোয়াডের সঙ্গে ভাগ — হলটা এত বড় যে দুজনেই লুট করতে পারে, তারপর সংঘর্ষ।",
+        "tipHi": "विशाल हॉल, मज़बूत लूट और मध्यम-जोखिम शुरुआती भिड़ंतों के साथ।",
+        "tipBn": "প্রশস্ত হল, শক্ত লুট আর মাঝারি-ঝুঁকির শুরুর সংঘর্ষসহ।"
+      },
+      {
+        "id": "kl-confinement",
+        "name": "Confinement",
+        "zone": "Northeast",
+        "risk": "medium",
+        "enemies": "Walls funnel everyone together — if a rival squad lands, the fight comes fast.",
+        "x": 80,
+        "y": 35,
+        "tip": "Walled prison compound great for tight CQC and safe mid-game positioning.",
+        "enemiesHi": "दीवारें सबको एक साथ धकेलती हैं — प्रतिद्वंद्वी स्क्वाड उतरे तो लड़ाई तेज़ी से आती है।",
+        "enemiesBn": "দেয়াল সবাইকে একসঙ্গে ঠেলে দেয় — প্রতিদ্বন্দ্বী স্কোয়াড নামলে লড়াই দ্রুত আসে।",
+        "tipHi": "दीवारों वाला जेल परिसर — सटे हुए सीक्यूसी और सुरक्षित मध्य-गेम पोज़िशन के लिए बेहतरीन।",
+        "tipBn": "দেয়ালঘেরা কারাগার কম্পাউন্ড — গায়ে-লাগা সিকিউসি আর নিরাপদ মধ্য-গেম অবস্থানের জন্য দারুণ।"
+      },
+      {
+        "id": "kl-foundation",
+        "name": "Foundation",
+        "zone": "Southwest",
+        "risk": "medium",
+        "enemies": "Usually light company; sightlines mean you will be spotted looting — stay behind cover.",
+        "x": 30,
+        "y": 34,
+        "tip": "Elevated ruin drop with solid cover and clean sightlines over western roads.",
+        "enemiesHi": "आमतौर पर हल्की संगत; नज़र-रेखाओं का मतलब लूटते समय तुम दिख जाओगे — कवर के पीछे रहो।",
+        "enemiesBn": "সাধারণত হালকা সঙ্গ; দৃষ্টিরেখা মানে লুট করার সময় তুমি ধরা পড়বে — কভারের পিছনে থাকো।",
+        "tipHi": "ऊँचा खंडहर ड्रॉप, ठोस कवर और पश्चिमी रोडों पर साफ़ नज़र-रेखाओं के साथ।",
+        "tipBn": "উঁচু ধ্বংসাবশেষ ড্রপ, শক্ত কভার আর পশ্চিমের রোডগুলোর উপর পরিষ্কার দৃষ্টিরেখাসহ।"
+      },
+      {
+        "id": "kl-sub",
+        "name": "The Sub",
+        "zone": "South",
+        "risk": "low",
+        "enemies": "Mostly quiet — an occasional squad shares the monument, fights are avoidable.",
+        "x": 45,
+        "y": 80,
+        "tip": "Grounded submarine monument — rich squad loot with easy southern escapes.",
+        "enemiesHi": "ज़्यादातर शांत — कभी-कभार कोई स्क्वाड स्मारक साझा करती है, लड़ाइयाँ टाली जा सकती हैं।",
+        "enemiesBn": "বেশিরভাগ শান্ত — মাঝে মাঝে কোনো স্কোয়াড স্মৃতিস্তম্ভ ভাগ করে, লড়াই এড়ানো যায়।",
+        "tipHi": "ज़मीन पर खड़ी पनडुब्बी स्मारक — भरपूर स्क्वाड लूट और आसान दक्षिणी निकास के साथ।",
+        "tipBn": "মাটিতে বসা সাবমেরিন স্মৃতিস্তম্ভ — প্রচুর স্কোয়াড লুট আর সহজ দক্ষিণের পালানোর পথসহ।"
+      },
+      {
+        "id": "kl-santa",
+        "name": "Santa Catarina",
+        "zone": "Southeast",
+        "risk": "low",
+        "enemies": "A calm edge start; expect to meet enemies only when rotating out.",
+        "x": 77,
+        "y": 52,
+        "tip": "Quiet ship-and-village edge drop for safe rank-push starts.",
+        "enemiesHi": "शांत किनारे की शुरुआत; दुश्मनों से मुलाकात सिर्फ़ बाहर घूमते समय की उम्मीद रखो।",
+        "enemiesBn": "শান্ত কিনারার শুরু; শত্রুদের সঙ্গে দেখা শুধু বাইরে ঘোরার সময়ই আশা করো।",
+        "tipHi": "शांत जहाज़-और-गाँव किनारे का ड्रॉप — सुरक्षित रैंक-पुश शुरुआत के लिए।",
+        "tipBn": "শান্ত জাহাজ-আর-গ্রামের কিনারার ড্রপ — নিরাপদ র‌্যাঙ্ক-পুশ শুরুর জন্য।"
+      }
+    ]
+  },
+  "nexterra": {
+    "name": "NeXTerra",
+    "drops": [
+      {
+        "id": "nx-intellect",
+        "name": "Intellect Center",
+        "zone": "North-Center",
+        "risk": "high",
+        "enemies": "Expect multiple squads — the complex is a fight hub from the opening minute.",
+        "x": 44,
+        "y": 14,
+        "tip": "High-traffic central complex with fast indoor fights and nearby portals.",
+        "enemiesHi": "कई स्क्वाडों की उम्मीद रखो — यह परिसर पहले मिनट से लड़ाई का केंद्र है।",
+        "enemiesBn": "একাধিক স্কোয়াড আশা করো — এই কমপ্লেক্স প্রথম মিনিট থেকেই লড়াইয়ের কেন্দ্র।",
+        "tipHi": "ज़्यादा आवाजाही वाला केंद्रीय परिसर, तेज़ अंदरूनी लड़ाइयों और पास के पोर्टल के साथ।",
+        "tipBn": "বেশি যাতায়াতের কেন্দ্রীয় কমপ্লেক্স, দ্রুত ভিতরের লড়াই আর কাছাকাছি পোর্টালসহ।"
+      },
+      {
+        "id": "nx-farmtopia",
+        "name": "Farmtopia",
+        "zone": "East",
+        "risk": "high",
+        "enemies": "Popular and packed — rival squads land in the domes most games.",
+        "x": 38,
+        "y": 52,
+        "tip": "Modern greenhouse domes packed with weapons and smooth flanking routes.",
+        "enemiesHi": "लोकप्रिय और भरा हुआ — ज़्यादातर गेमों में प्रतिद्वंद्वी स्क्वाड गुंबदों में उतरती हैं।",
+        "enemiesBn": "জনপ্রিয় আর ভিড়ে ভরা — বেশিরভাগ গেমে প্রতিদ্বন্দ্বী স্কোয়াড গম্বুজগুলোতে নামে।",
+        "tipHi": "आधुनिक ग्रीनहाउस गुंबद, हथियारों और सहज फ़्लैंक रास्तों से भरे।",
+        "tipBn": "আধুনিক গ্রিনহাউস গম্বুজ, অস্ত্র আর মসৃণ ফ্ল্যাঙ্ক পথে ভরা।"
+      },
+      {
+        "id": "nx-zipway",
+        "name": "Zipway",
+        "zone": "Center",
+        "risk": "high",
+        "enemies": "Landing can be quiet, but the hub draws constant traffic — never loot in the open.",
+        "x": 64,
+        "y": 51,
+        "tip": "Zip-line hub connecting the entire map — expect constant mid-game traffic.",
+        "enemiesHi": "लैंडिंग शांत हो सकती है, लेकिन हब लगातार आवाजाही खींचता है — खुले में कभी लूट मत करो।",
+        "enemiesBn": "ল্যান্ডিং শান্ত হতে পারে, কিন্তু হাবটা অনবরত যাতায়াত টানে — খোলা জায়গায় কখনো লুট কোরো না।",
+        "tipHi": "पूरे मैप को जोड़ने वाला ज़िप-लाइन हब — मध्य-गेम में लगातार आवाजाही की उम्मीद रखो।",
+        "tipBn": "পুরো ম্যাপকে জোড়া জিপ-লাইন হাব — মধ্য-গেমে অনবরত যাতায়াত আশা করো।"
+      },
+      {
+        "id": "nx-deca",
+        "name": "Deca Square",
+        "zone": "South-Center",
+        "risk": "medium",
+        "enemies": "Moderate company; the plaza's symmetry means early CQC if anyone shares it.",
+        "x": 54,
+        "y": 76,
+        "tip": "Symmetric plaza with quick Vending Machine access and crisp CQC angles.",
+        "enemiesHi": "मध्यम संगत; प्लाज़ा की समरूपता का मतलब कोई साझा करे तो शुरुआती सीक्यूसी।",
+        "enemiesBn": "মাঝারি সঙ্গ; প্লাজার প্রতিসাম্য মানে কেউ ভাগ করলে শুরুর সিকিউসি।",
+        "tipHi": "समरूप प्लाज़ा, तेज़ वेंडिंग मशीन पहुँच और साफ़ सीक्यूसी कोणों के साथ।",
+        "tipBn": "প্রতিসম প্লাজা, দ্রুত ভেন্ডিং মেশিন সুবিধা আর পরিষ্কার সিকিউসি কোণসহ।"
+      },
+      {
+        "id": "nx-plazaria",
+        "name": "Plazaria",
+        "zone": "West",
+        "risk": "medium",
+        "enemies": "Usually one rival squad at most — a balanced, readable start.",
+        "x": 37,
+        "y": 67,
+        "tip": "Balanced commercial district with solid squad loot and moderate early risk.",
+        "enemiesHi": "आमतौर पर ज़्यादा से ज़्यादा एक प्रतिद्वंद्वी स्क्वाड — संतुलित, समझने योग्य शुरुआत।",
+        "enemiesBn": "সাধারণত সর্বোচ্চ একটা প্রতিদ্বন্দ্বী স্কোয়াড — ভারসাম্যপূর্ণ, বোঝা যায় এমন শুরু।",
+        "tipHi": "संतुलित व्यावसायिक इलाका, ठोस स्क्वाड लूट और मध्यम शुरुआती जोखिम के साथ।",
+        "tipBn": "ভারসাম্যপূর্ণ বাণিজ্যিক এলাকা, শক্ত স্কোয়াড লুট আর মাঝারি শুরুর ঝুঁকিসহ।"
+      },
+      {
+        "id": "nx-grav",
+        "name": "Grav Labs",
+        "zone": "Southwest",
+        "risk": "medium",
+        "enemies": "Light-to-moderate company; enemies use the low gravity too — watch the sky, not just doors.",
+        "x": 16,
+        "y": 70,
+        "tip": "Low-gravity zone enabling huge jump-shots — bring high-mobility SMGs or shotguns.",
+        "enemiesHi": "हल्की से मध्यम संगत; दुश्मन भी कम गुरुत्व का इस्तेमाल करते हैं — सिर्फ़ दरवाज़े नहीं, आसमान पर भी नज़र रखो।",
+        "enemiesBn": "হালকা থেকে মাঝারি সঙ্গ; শত্রুরাও কম মাধ্যাকর্ষণ ব্যবহার করে — শুধু দরজা নয়, আকাশের দিকেও নজর রাখো।",
+        "tipHi": "कम-गुरुत्व वाला ज़ोन, बड़ी जंप-शॉट की सुविधा देता है — ज़्यादा गतिशीलता वाले SMG या शॉटगन लाओ।",
+        "tipBn": "কম-মাধ্যাকর্ষণের জোন, বড় জাম্প-শটের সুযোগ দেয় — বেশি গতিশীল SMG বা শটগান আনো।"
+      },
+      {
+        "id": "nx-museum",
+        "name": "Museum",
+        "zone": "Northwest",
+        "risk": "low",
+        "enemies": "A safer start — most lobbies leave the halls to one squad.",
+        "x": 21,
+        "y": 34,
+        "tip": "Clean indoor halls with generous loot and safer opening minutes.",
+        "enemiesHi": "एक सुरक्षित शुरुआत — ज़्यादातर लॉबी हॉल एक ही स्क्वाड के लिए छोड़ देती हैं।",
+        "enemiesBn": "একটা নিরাপদ শুরু — বেশিরভাগ লবি হলগুলো একটা স্কোয়াডের জন্যই ছেড়ে দেয়।",
+        "tipHi": "साफ़ अंदरूनी हॉल, उदार लूट और सुरक्षित शुरुआती मिनटों के साथ।",
+        "tipBn": "পরিষ্কার ভিতরের হল, প্রচুর লুট আর নিরাপদ শুরুর মিনিটসহ।"
+      },
+      {
+        "id": "nx-rust",
+        "name": "Rust Town",
+        "zone": "Southeast",
+        "risk": "low",
+        "enemies": "Quiet edge drop; your risk is portal rotations arriving geared, not the landing.",
+        "x": 86,
+        "y": 52,
+        "tip": "Quieter industrial edge drop ideal for gathering coins before rotating via portals.",
+        "enemiesHi": "शांत किनारे का ड्रॉप; तुम्हारा जोखिम लैंडिंग नहीं, तैयार होकर आने वाले पोर्टल रोटेशन हैं।",
+        "enemiesBn": "শান্ত কিনারার ড্রপ; তোমার ঝুঁকি ল্যান্ডিং নয়, প্রস্তুত হয়ে আসা পোর্টাল রোটেশন।",
+        "tipHi": "शांत औद्योगिक किनारे का ड्रॉप — पोर्टल से घूमने से पहले कॉइन जमा करने के लिए आदर्श।",
+        "tipBn": "শান্ত শিল্প কিনারার ড্রপ — পোর্টাল দিয়ে ঘোরার আগে কয়েন জমানোর জন্য আদর্শ।"
+      }
+    ]
+  },
+  "solara": {
+    "name": "Solara",
+    "drops": [
+      {
+        "id": "sl-hub",
+        "name": "The Hub",
+        "zone": "Center",
+        "risk": "high",
+        "enemies": "Solara's busiest crossroads — expect squads arriving on foot AND by rail from the first minute.",
+        "x": 50,
+        "y": 50,
+        "tip": "Central rail crossroads with intense early action and instant rail exits in every direction.",
+        "enemiesHi": "सोलारा का सबसे व्यस्त चौराहा — पहले मिनट से पैदल और रेल से आने वाली स्क्वाडों की उम्मीद रखो।",
+        "enemiesBn": "সোলারার সবচেয়ে ব্যস্ত মোড় — প্রথম মিনিট থেকেই পায়ে হেঁটে আর রেলে আসা স্কোয়াড আশা করো।",
+        "tipHi": "केंद्रीय रेल चौराहा, तीव्र शुरुआती एक्शन और हर दिशा में तुरंत रेल निकास के साथ।",
+        "tipBn": "কেন্দ্রীয় রেল মোড়, তীব্র শুরুর অ্যাকশন আর প্রতিটা দিকে তাৎক্ষণিক রেল বেরোনোর পথসহ।"
+      },
+      {
+        "id": "sl-tv",
+        "name": "TV Tower",
+        "zone": "North-Center",
+        "risk": "high",
+        "enemies": "Expect snipers and at least one rival squad racing for the high ground.",
+        "x": 50,
+        "y": 50,
+        "tip": "High-ground broadcast hill giving commanding sightlines over surrounding rail lines.",
+        "enemiesHi": "स्नाइपरों और ऊँची जगह के लिए रेस करती कम से कम एक प्रतिद्वंद्वी स्क्वाड की उम्मीद रखो।",
+        "enemiesBn": "স্নাইপার আর উঁচু জায়গার জন্য রেস করা অন্তত একটা প্রতিদ্বন্দ্বী স্কোয়াড আশা করো।",
+        "tipHi": "ऊँची जगह पर ब्रॉडकास्ट पहाड़ी — आसपास की रेल लाइनों पर दबदबे वाली नज़र-रेखाएँ देती है।",
+        "tipBn": "উঁচু জায়গায় ব্রডকাস্ট পাহাড় — চারপাশের রেল লাইনের উপর কর্তৃত্বপূর্ণ দৃষ্টিরেখা দেয়।"
+      },
+      {
+        "id": "sl-studio",
+        "name": "Studio",
+        "zone": "West",
+        "risk": "high",
+        "enemies": "Dense and loud — soundstage fights start immediately when squads share the drop.",
+        "x": 50,
+        "y": 50,
+        "tip": "Dense soundstages built for SMG/shotgun skirmishes and fast FF Coin farming.",
+        "enemiesHi": "घना और शोरगुल भरा — स्क्वाड ड्रॉप साझा करें तो साउंडस्टेज लड़ाइयाँ तुरंत शुरू हो जाती हैं।",
+        "enemiesBn": "ঘন আর শোরগোলে ভরা — স্কোয়াড ড্রপ ভাগ করলে সাউন্ডস্টেজ লড়াই সঙ্গে সঙ্গে শুরু হয়ে যায়।",
+        "tipHi": "घने साउंडस्टेज — SMG और शॉटगन झड़पों और तेज़ FF कॉइन फ़ार्मिंग के लिए बने।",
+        "tipBn": "ঘন সাউন্ডস্টেজ — SMG আর শটগান সংঘর্ষ আর দ্রুত FF কয়েন ফার্মিংয়ের জন্য তৈরি।"
+      },
+      {
+        "id": "sl-bloom",
+        "name": "Bloomtown",
+        "zone": "East",
+        "risk": "medium",
+        "enemies": "Moderate company; residential cover keeps early fights avoidable.",
+        "x": 50,
+        "y": 50,
+        "tip": "Balanced residential town with steady loot and quick slide-rail rotations.",
+        "enemiesHi": "मध्यम संगत; रिहायशी कवर शुरुआती लड़ाइयों को टालने योग्य रखता है।",
+        "enemiesBn": "মাঝারি সঙ্গ; আবাসিক কভার শুরুর লড়াই এড়ানো যায় এমন রাখে।",
+        "tipHi": "संतुलित रिहायशी शहर, स्थिर लूट और तेज़ स्लाइड-रेल रोटेशन के साथ।",
+        "tipBn": "ভারসাম্যপূর্ণ আবাসিক শহর, স্থির লুট আর দ্রুত স্লাইড-রেল রোটেশনসহ।"
+      },
+      {
+        "id": "sl-eco",
+        "name": "Eco Drain",
+        "zone": "South",
+        "risk": "medium",
+        "enemies": "Lower lobby pressure — usually one squad or none; the channel exposes you while looting.",
+        "x": 50,
+        "y": 50,
+        "tip": "Industrial channel offering solid squad gear with lower early lobby pressure.",
+        "enemiesHi": "लॉबी का दबाव कम — आमतौर पर एक स्क्वाड या कोई नहीं; चैनल लूटते समय तुम्हें उजागर करता है।",
+        "enemiesBn": "লবির চাপ কম — সাধারণত একটা স্কোয়াড অথবা কেউ নয়; চ্যানেলটা লুট করার সময় তোমাকে উন্মুক্ত করে।",
+        "tipHi": "औद्योगिक चैनल — ठोस स्क्वाड सामान और कम शुरुआती लॉबी दबाव के साथ।",
+        "tipBn": "শিল্প চ্যানেল — শক্ত স্কোয়াড সরঞ্জাম আর কম শুরুর লবি চাপসহ।"
+      },
+      {
+        "id": "sl-bayside",
+        "name": "Bayside",
+        "zone": "Coast",
+        "risk": "low",
+        "enemies": "A calm waterfront start; enemies arrive by rail later, not at landing.",
+        "x": 88,
+        "y": 84,
+        "tip": "Calmer waterfront start to gear up cleanly before riding rails into mid-game circles.",
+        "enemiesHi": "शांत वॉटरफ़्रंट शुरुआत; दुश्मन बाद में रेल से आते हैं, लैंडिंग पर नहीं।",
+        "enemiesBn": "শান্ত ওয়াটারফ্রন্ট শুরু; শত্রুরা পরে রেলে আসে, ল্যান্ডিংয়ে নয়।",
+        "tipHi": "शांत वॉटरफ़्रंट शुरुआत — मध्य-गेम सर्कल में रेल से जाने से पहले साफ़-सुथरी तैयारी के लिए।",
+        "tipBn": "শান্ত ওয়াটারফ্রন্ট শুরু — মধ্য-গেম সার্কেলে রেলে যাওয়ার আগে পরিষ্কারভাবে প্রস্তুত হওয়ার জন্য।"
+      },
+      {
+        "id": "sl-aquarium",
+        "name": "Aquarium",
+        "zone": "South",
+        "risk": "low",
+        "enemies": "Usually quiet; the single big building means a rival squad is easy to hear coming.",
+        "x": 56,
+        "y": 86,
+        "tip": "The big aquarium building in the south — solid loot and cover, then rotate north toward The Hub.",
+        "enemiesHi": "आमतौर पर शांत; एक ही बड़ी इमारत का मतलब प्रतिद्वंद्वी स्क्वाड का आना आसानी से सुनाई देता है।",
+        "enemiesBn": "সাধারণত শান্ত; একটাই বড় ভবন মানে প্রতিদ্বন্দ্বী স্কোয়াডের আসা সহজে শোনা যায়।",
+        "tipHi": "दक्षिण में बड़ी एक्वेरियम इमारत — ठोस लूट और कवर, फिर उत्तर द हब की ओर घूमो।",
+        "tipBn": "দক্ষিণে বড় অ্যাকোয়ারিয়াম ভবন — শক্ত লুট আর কভার, তারপর উত্তরে দ্য হাবের দিকে ঘোরো।"
+      }
+    ]
+  }
 }
