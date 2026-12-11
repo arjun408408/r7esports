@@ -179,10 +179,10 @@
       <div><span class="goal">🏆 Team Goal: Qualify for T1 &amp; FFMIC — Represent West Bengal</span></div>
     </div>
   </div>
-  <!-- Social proof figures verified from Firebase on 9 Dec 2026 (486 registered users, 172 teams). Refresh these numbers from Firebase before raising them. -->
+  <!-- Social proof figures verified from Firebase console 11 Dec 2026 (1717 registered players, 1068 teams). Numbers load from stats.json — update that file from Firebase meta/stats. -->
   <div class="trust">
     <span class="pulse"></span>
-    <span>Trusted by <b>480+ Free Fire players</b> — <b>170+ teams</b> already run their daily grind on R7 E-SPORTS.</span>
+    <span>Trusted by <b><span class="statPlayers">1,700+</span> Free Fire players</b> — <b><span class="statTeams">1,000+</span> teams</b> already run their daily grind on R7 E-SPORTS.</span>
   </div>
   <div class="platforms">
     <div class="plat">
@@ -202,8 +202,8 @@
 
 <div class="band">
   <div class="stats">
-    <div class="stat"><b>480+</b><span>Registered players</span></div>
-    <div class="stat"><b>170+</b><span>Teams created</span></div>
+    <div class="stat"><b class="statPlayers">1,700+</b><span>Registered players</span></div>
+    <div class="stat"><b class="statTeams">1,000+</b><span>Teams created</span></div>
     <div class="stat"><b>5</b><span>Pro maps covered</span></div>
     <div class="stat"><b>340+</b><span>Points marked on maps</span></div>
     <div class="stat"><b>₹0</b><span>Free. No ads, no packs.</span></div>
@@ -216,7 +216,7 @@
     <div>
       <p>Every serious Free Fire team has the same four problems. Nobody agrees on roles until the lobby is already open. The rotation plan lives in the IGL's head — and dies there. Practice happens "whenever", which means almost never. And the one match everyone played well? Nobody wrote down what worked.</p>
       <p>R7 E-SPORTS fixes the boring parts so the fun part — actually playing — gets better. Roles are locked before match day. The IGL draws the rotation on a real map board that the whole team can open. Drills have targets, deadlines, and an alarm that does not shut up until the work is done.</p>
-      <p>It started as a tool for our own team, Team Ruthless. Then other teams asked for it. Now 170+ teams use it — and it is still free, still updated, still made by players.</p>
+      <p>It started as a tool for our own team, Team Ruthless. Then other teams asked for it. Now <span class="statTeams">1,000+</span> teams use it — and it is still free, still updated, still made by players.</p>
     </div>
     <blockquote>
       "We didn't need more aim. We needed everybody to know the plan before the plane took off. That's literally why this app exists."
@@ -324,7 +324,7 @@
 
   <div class="cta">
     <h2>Ready to Fix Your Team?</h2>
-    <p class="lead" style="margin:0 auto;">170+ teams already did. Comment <b>"APP"</b> on our Instagram promo — or just download it right now.</p>
+    <p class="lead" style="margin:0 auto;"><span class="statTeams">1,000+</span> teams already did. Comment <b>"APP"</b> on our Instagram promo — or just download it right now.</p>
     <a class="dlbig" href="app.apk" download="R7-ESPORTS.apk">⬇ Get R7 E-SPORTS Free</a>
   </div>
 
@@ -506,6 +506,6 @@
   load();
 })();
 </script>
-<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{document.querySelectorAll('.appVersion').forEach(e=>e.textContent=v.versionName)}).catch(()=>{});fetch('app.apk',{method:'HEAD'}).then(r=>{var n=+r.headers.get('content-length');if(n)document.getElementById('apkSize').textContent=Math.round(n/1048576)+' MB'}).catch(()=>{});</script>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{document.querySelectorAll('.appVersion').forEach(e=>e.textContent=v.versionName)}).catch(()=>{});fetch('app.apk',{method:'HEAD'}).then(r=>{var n=+r.headers.get('content-length');if(n)document.getElementById('apkSize').textContent=Math.round(n/1048576)+' MB'}).catch(()=>{});fetch('stats.json?t='+Date.now()).then(r=>r.json()).then(s=>{var f=n=>n>=1000?(Math.floor(n/100)*100).toLocaleString('en-IN')+'+':n+'+';document.querySelectorAll('.statPlayers').forEach(e=>e.textContent=f(s.players));document.querySelectorAll('.statTeams').forEach(e=>e.textContent=f(s.teams))}).catch(()=>{});</script>
 </body>
 </html>
