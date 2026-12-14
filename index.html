@@ -35,7 +35,7 @@
   "author": { "@type": "Organization", "name": "Team Ruthless" },
   "creator": { "@type": "Person", "name": "Nalox" },
   "softwareVersion": "4.7.2",
-  "downloadUrl": "https://arjun408408.github.io/r7esports/app.apk"
+  "downloadUrl": "https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk"
 }
 </script>
 <script type="application/ld+json">
@@ -166,7 +166,7 @@
   <img src="logo.png" alt="R7 E-SPORTS logo">
   <div class="name">R7 <span>E-SPORTS</span></div>
   <span class="ver">v4.0 — latest</span>
-  <a class="dlmini" href="app.apk" download="R7-ESPORTS.apk">⬇ Download</a>
+  <a class="dlmini" href="https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk" download="R7-ESPORTS.apk">⬇ Download</a>
 </div>
 
 <div class="hero">
@@ -189,7 +189,7 @@
       <h3>🤖 For Android</h3>
       <p>Download the official app and set your team up today. The app updates itself from inside — no re-downloading every version.</p>
       <p class="meta">Android 7+ • <span id="apkSize">94 MB</span> • Version <span class="appVersion">4.7.2</span> • 100% Free</p>
-      <a class="dlcard" href="app.apk" download="R7-ESPORTS.apk">⬇ Download for Android</a>
+      <a class="dlcard" href="https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk" download="R7-ESPORTS.apk">⬇ Download for Android</a>
     </div>
     <div class="plat">
       <h3>🍎 For iOS</h3>
@@ -325,7 +325,7 @@
   <div class="cta">
     <h2>Ready to Fix Your Team?</h2>
     <p class="lead" style="margin:0 auto;"><span class="statTeams">1,000+</span> teams already did. Comment <b>"APP"</b> on our Instagram promo — or just download it right now.</p>
-    <a class="dlbig" href="app.apk" download="R7-ESPORTS.apk">⬇ Get R7 E-SPORTS Free</a>
+    <a class="dlbig" href="https://github.com/arjun408408/r7-download/releases/download/v4.8.1/R7-v4.8.1-final.apk" download="R7-ESPORTS.apk">⬇ Get R7 E-SPORTS Free</a>
   </div>
 
   <h2>FAQ</h2>
@@ -506,6 +506,6 @@
   load();
 })();
 </script>
-<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{document.querySelectorAll('.appVersion').forEach(e=>e.textContent=v.versionName)}).catch(()=>{});fetch('app.apk',{method:'HEAD'}).then(r=>{var n=+r.headers.get('content-length');if(n)document.getElementById('apkSize').textContent=Math.round(n/1048576)+' MB'}).catch(()=>{});fetch('stats.json?t='+Date.now()).then(r=>r.json()).then(s=>{var f=n=>n>=1000?(Math.floor(n/100)*100).toLocaleString('en-IN')+'+':n+'+';document.querySelectorAll('.statPlayers').forEach(e=>e.textContent=f(s.players));document.querySelectorAll('.statTeams').forEach(e=>e.textContent=f(s.teams))}).catch(()=>{});</script>
+<script>fetch('version.json?t='+Date.now()).then(r=>r.json()).then(v=>{document.querySelectorAll('.appVersion').forEach(e=>e.textContent=v.versionName)}).catch(()=>{});fetch('stats.json?t='+Date.now()).then(r=>r.json()).then(s=>{var f=n=>n>=1000?(Math.floor(n/100)*100).toLocaleString('en-IN')+'+':n+'+';document.querySelectorAll('.statPlayers').forEach(e=>e.textContent=f(s.players));document.querySelectorAll('.statTeams').forEach(e=>e.textContent=f(s.teams))}).catch(()=>{});</script>
 </body>
 </html>
