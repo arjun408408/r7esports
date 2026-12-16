@@ -41,22 +41,21 @@
 <body style="background:#0A0E13;margin:0">
   <div id="r7-loading" style="color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh;font-weight:700">R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading…</span></div>
   <script>
-    // Kill any stale Flutter service worker + caches from older
-    // builds (they served an old main.dart.js with the blank-AI
-    // bug even after deploys). Runs before the bootstrap so the
-    // fresh build is what loads; harmless when none exist.
+    // Kill any stale Flutter service worker/cache from older
+    // preview builds — it pinned an old main.dart.js in Chrome
+    // and made fixed screens look still-broken (13 Dec audit).
     if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistrations().then(function (regs) {
-        regs.forEach(function (r) { r.unregister(); });
-      }).catch(function () {});
+      navigator.serviceWorker.getRegistrations()
+        .then(function(rs){ rs.forEach(function(r){ r.unregister(); }); })
+        .catch(function(){});
     }
-    if (window.caches && caches.keys) {
-      caches.keys().then(function (keys) {
-        keys.forEach(function (k) { caches.delete(k); });
-      }).catch(function () {});
+    if (window.caches) {
+      caches.keys().then(function(ks){
+        ks.forEach(function(k){ caches.delete(k); });
+      }).catch(function(){});
     }
   </script>
-  <script src="flutter_bootstrap.js?v=20261214c" async></script>
+  <script src="flutter_bootstrap.js?v=20261216" async></script>
   <script>window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});</script>
 </body>
 </html>
