@@ -44,18 +44,36 @@
     // Kill any stale Flutter service worker/cache from older
     // preview builds — it pinned an old main.dart.js in Chrome
     // and made fixed screens look still-broken (13 Dec audit).
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.getRegistrations()
-        .then(function(rs){ rs.forEach(function(r){ r.unregister(); }); })
-        .catch(function(){});
-    }
-    if (window.caches) {
-      caches.keys().then(function(ks){
-        ks.forEach(function(k){ caches.delete(k); });
-      }).catch(function(){});
-    }
+    (async function(){
+      try{
+        var hadController = !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+        if ('serviceWorker' in navigator) {
+          var rs = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(rs.map(function(r){ return r.unregister(); }));
+        }
+        if (window.caches) {
+          var ks = await caches.keys();
+          await Promise.all(ks.map(function(k){ return caches.delete(k); }));
+        }
+        if (hadController && !sessionStorage.getItem('r7-sw-killed')) {
+          sessionStorage.setItem('r7-sw-killed','1');
+          location.reload();
+        }
+      }catch(e){}
+    })();
   </script>
-  <script src="flutter_bootstrap.js?v=20261216" async></script>
-  <script>window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});</script>
+  <script src="flutter_bootstrap.js" async></script>
+  <script>
+    window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});
+    // Never sit on Loading forever (23 Dec demo fault: wrong
+    // --base-href made flutter_bootstrap.js 404 under the
+    // /r7-demo-preview/ subpath, first frame never fired).
+    // After 25s with no first frame, show a retry instead.
+    setTimeout(function(){
+      var e=document.getElementById('r7-loading');
+      if(!e) return;
+      e.innerHTML='R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading is taking too long. Check your internet and try again.</span><br><button onclick="location.reload()" style="margin-top:16px;padding:10px 28px;border:0;border-radius:8px;background:#1DB954;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Retry</button>';
+    },25000);
+  </script>
 </body>
 </html>
