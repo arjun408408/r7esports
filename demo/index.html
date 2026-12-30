@@ -37,6 +37,7 @@
 
   <title>R7 E-SPORTS</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="preload" as="script" href="main.c67a0ebc.js">
 </head>
 <body style="background:#0A0E13;margin:0">
   <div id="r7-loading" style="color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh;font-weight:700">R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading…</span></div>
@@ -72,34 +73,46 @@
     var s = document.createElement('script');
     s.src = 'flutter_bootstrap.js?v=' + Date.now();
     s.async = true;
+    // Bootstrap itself failed (404/network): auto-retry once
+    // immediately instead of waiting for the 45s timer.
+    s.onerror = function(){ if(window.r7AutoRetry) window.r7AutoRetry(); };
     document.body.appendChild(s);
   </script>
   <script>
+    // Cold first load downloads ~12MB (main bundle + CanvasKit)
+    // over phone hotspot — 31 Dec 03:12 IST Chrome check hit the
+    // old 12s timeout and showed a false Retry screen, then a
+    // refresh (warm cache) loaded Home fine. So: no error screen
+    // on a merely-slow first load. Status text only at 10s/25s,
+    // one automatic cache-bust reload at 45s (no tap needed),
+    // Retry screen only if the second load also exceeds 45s.
+    function r7Status(msg){
+      var e=document.getElementById('r7-loading');
+      if(e) e.innerHTML='R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">'+msg+'</span>';
+    }
+    function r7AutoRetry(){
+      if(sessionStorage.getItem('r7-load-retry')) return false;
+      sessionStorage.setItem('r7-load-retry','1');
+      r7Status('Updating to the latest version…');
+      (async function(){
+        try{
+          if('serviceWorker' in navigator){var rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(function(r){return r.unregister();}));}
+          if(window.caches){var ks=await caches.keys();await Promise.all(ks.map(function(k){return caches.delete(k);}));}
+        }catch(err){}
+        var u=new URL(location.href);u.searchParams.set('v',Date.now());location.replace(u.toString());
+      })();
+      return true;
+    }
+    window.r7AutoRetry = r7AutoRetry;
     window.addEventListener('flutter-first-frame',function(){sessionStorage.removeItem('r7-load-retry');var e=document.getElementById('r7-loading');if(e)e.remove();});
-    // Never sit on Loading forever (23 Dec demo fault: wrong
-    // --base-href made flutter_bootstrap.js 404 under the
-    // /r7-demo-preview/ subpath, first frame never fired).
-    // After 25s with no first frame, show a retry instead.
+    setTimeout(function(){r7Status('Loading… first load takes a little longer');},10000);
+    setTimeout(function(){r7Status('Still loading… please wait');},25000);
     setTimeout(function(){
       var e=document.getElementById('r7-loading');
       if(!e) return;
-      // Auto-retry once with full cache bust: stale service
-      // worker / Cloudflare-cached bundle mismatch (31 Dec
-      // 03:04 IST Arjun phone+PC stuck on Loading).
-      if(!sessionStorage.getItem('r7-load-retry')){
-        sessionStorage.setItem('r7-load-retry','1');
-        e.innerHTML='R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Updating to the latest version…</span>';
-        (async function(){
-          try{
-            if('serviceWorker' in navigator){var rs=await navigator.serviceWorker.getRegistrations();await Promise.all(rs.map(function(r){return r.unregister();}));}
-            if(window.caches){var ks=await caches.keys();await Promise.all(ks.map(function(k){return caches.delete(k);}));}
-          }catch(err){}
-          var u=new URL(location.href);u.searchParams.set('v',Date.now());location.replace(u.toString());
-        })();
-        return;
-      }
+      if(r7AutoRetry()) return;
       e.innerHTML='R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">App could not load. Close this tab and open the demo link again.</span><br><button onclick="sessionStorage.removeItem(\'r7-load-retry\');var u=new URL(location.href);u.searchParams.set(\'v\',Date.now());location.replace(u.toString())" style="margin-top:16px;padding:10px 28px;border:0;border-radius:8px;background:#1DB954;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Retry</button>';
-    },12000);
+    },45000);
   </script>
 </body>
 </html>
