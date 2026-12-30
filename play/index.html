@@ -62,7 +62,18 @@
       }catch(e){}
     })();
   </script>
-  <script src="flutter_bootstrap.js" async></script>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <script>
+    // Cloudflare caches main.dart.js for 4h (30 Dec: sign-in fix
+    // deployed but Arjun's Chrome kept the old bundle and the same
+    // error). Version-stamp the bootstrap per load so a fresh
+    // deploy is picked up immediately; deploy also renames
+    // main.dart.js to a versioned file in flutter_bootstrap.js.
+    var s = document.createElement('script');
+    s.src = 'flutter_bootstrap.js?v=' + Date.now();
+    s.async = true;
+    document.body.appendChild(s);
+  </script>
   <script>
     window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});
     // Never sit on Loading forever (23 Dec demo fault: wrong
