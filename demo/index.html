@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    the path to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/demo/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0A0E13">
+  <meta name="description" content="R7 E-SPORTS — Team Ruthless Free Fire drills, alarms and strategy playbook.">
+
+  <!-- Google Sign-In (web) -->
+  <meta name="google-signin-client_id" content="79003453772-cve08jdaneporb6su7tflh2jqah4d0h1.apps.googleusercontent.com">
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="R7 E-SPORTS">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>R7 E-SPORTS</title>
+  <link rel="manifest" href="manifest.json">
+</head>
+<body style="background:#0A0E13;margin:0">
+  <div id="r7-loading" style="color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh;font-weight:700">R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading…</span></div>
+  <script>
+    // Kill any stale Flutter service worker/cache from older
+    // preview builds — it pinned an old main.dart.js in Chrome
+    // and made fixed screens look still-broken (13 Dec audit).
+    (async function(){
+      try{
+        var hadController = !!(navigator.serviceWorker && navigator.serviceWorker.controller);
+        if ('serviceWorker' in navigator) {
+          var rs = await navigator.serviceWorker.getRegistrations();
+          await Promise.all(rs.map(function(r){ return r.unregister(); }));
+        }
+        if (window.caches) {
+          var ks = await caches.keys();
+          await Promise.all(ks.map(function(k){ return caches.delete(k); }));
+        }
+        if (hadController && !sessionStorage.getItem('r7-sw-killed')) {
+          sessionStorage.setItem('r7-sw-killed','1');
+          location.reload();
+        }
+      }catch(e){}
+    })();
+  </script>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <script>
+    // Cloudflare caches main.dart.js for 4h (30 Dec: sign-in fix
+    // deployed but Arjun's Chrome kept the old bundle and the same
+    // error). Version-stamp the bootstrap per load so a fresh
+    // deploy is picked up immediately; deploy also renames
+    // main.dart.js to a versioned file in flutter_bootstrap.js.
+    var s = document.createElement('script');
+    s.src = 'flutter_bootstrap.js?v=' + Date.now();
+    s.async = true;
+    document.body.appendChild(s);
+  </script>
+  <script>
+    window.addEventListener('flutter-first-frame',function(){var e=document.getElementById('r7-loading');if(e)e.remove();});
+    // Never sit on Loading forever (23 Dec demo fault: wrong
+    // --base-href made flutter_bootstrap.js 404 under the
+    // /r7-demo-preview/ subpath, first frame never fired).
+    // After 25s with no first frame, show a retry instead.
+    setTimeout(function(){
+      var e=document.getElementById('r7-loading');
+      if(!e) return;
+      e.innerHTML='R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading is taking too long. Check your internet and try again.</span><br><button onclick="location.reload()" style="margin-top:16px;padding:10px 28px;border:0;border-radius:8px;background:#1DB954;color:#fff;font-weight:700;font-size:15px;cursor:pointer">Retry</button>';
+    },25000);
+  </script>
+</body>
+</html>
