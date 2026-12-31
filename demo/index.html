@@ -14,7 +14,7 @@
     This is a placeholder for base href that will be replaced by the value of
     the `--base-href` argument provided to `flutter build`.
   -->
-  <base href="$FLUTTER_BASE_HREF">
+  <base href="/demo/">
 
   <meta charset="UTF-8">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
@@ -37,13 +37,12 @@
 
   <title>R7 E-SPORTS</title>
   <link rel="manifest" href="manifest.json">
-  <link rel="preload" as="script" href="main.bf61e130.js">
 </head>
 <body style="background:#0A0E13;margin:0">
   <div id="r7-loading" style="color:#fff;font-family:-apple-system,sans-serif;text-align:center;padding-top:40vh;font-weight:700">R7 E-SPORTS<br><span style="color:#9aa7b4;font-weight:400;font-size:14px">Loading…</span></div>
   <script>
     // Kill any stale Flutter service worker/cache from older
-    // preview builds — it pinned an old main.dart.js in Chrome
+    // preview builds — it pinned an old main.405dcc54.js in Chrome
     // and made fixed screens look still-broken (13 Dec audit).
     (async function(){
       try{
@@ -65,11 +64,11 @@
   </script>
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
   <script>
-    // Cloudflare caches main.dart.js for 4h (30 Dec: sign-in fix
+    // Cloudflare caches main.405dcc54.js for 4h (30 Dec: sign-in fix
     // deployed but Arjun's Chrome kept the old bundle and the same
     // error). Version-stamp the bootstrap per load so a fresh
     // deploy is picked up immediately; deploy also renames
-    // main.dart.js to a versioned file in flutter_bootstrap.js.
+    // main.405dcc54.js to a versioned file in flutter_bootstrap.js.
     var s = document.createElement('script');
     s.src = 'flutter_bootstrap.js?v=' + Date.now();
     s.async = true;
