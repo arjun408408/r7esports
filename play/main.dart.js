@@ -151754,13 +151754,13 @@ q=q.p4
 if(q.length===0)p.push(A.d1(B.kE,"No updates yet","The organiser's announcements will appear here."))
 else B.c.u(p,new A.K(q,new A.bvx(),A.M(q).i("K<1,m>")))
 return A.a_(p,B.o,B.e,B.f)},
-gxz(){var s,r,q=this.d
-q===$&&A.c()
-s=q.cx
+gxz(){var s,r,q="sc_1798649918237_e4xhbYTVUcZg3wBTPdceRnvF3Ur1",p=this.d
+p===$&&A.c()
+s=p.cx
 r=s.length!==0&&B.c.de(s,new A.buF())
-if(s.length!==0&&!r)return s
-q=this.d
-return q.a==="sc_1798649918237_e4xhbYTVUcZg3wBTPdceRnvF3Ur1"?B.agZ:q.cx},
+if(s.length!==0&&!r&&this.d.a!==q)return s
+p=this.d
+return p.a===q?B.agZ:p.cx},
 aLQ(){var s,r,q,p,o,n,m,l,k,j,i,h,g,f=this,e=null,d=f.gxz()
 if(d.length!==0){s=A.bRi(d)
 r=f.ch
